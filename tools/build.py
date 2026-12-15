@@ -21,7 +21,7 @@ import concurrent.futures, datetime, html, json, os, pathlib, shutil, subprocess
 from bs4 import BeautifulSoup
 
 # The public address of the site. Change this if the site moves (e.g. to https://omls.dmi.unibas.ch/).
-SITE = "https://omls-group.github.io/dmi-omlsgroup.github.io/"
+SITE = "https://omls-group.github.io/"
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "tools" / "template.html"

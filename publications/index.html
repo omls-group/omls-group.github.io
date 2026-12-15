@@ -5,7 +5,7 @@
 
 <base href="../"/>
 
-<title>Publications · OMLS Group, University of Basel</title><meta content="Papers by the OMLS group at the University of Basel on optimization, SDE models of optimizers, deep learning theory, distributed and private training, LLMs and quantum machine learning." name="description"/><link href="https://omls-group.github.io/dmi-omlsgroup.github.io/publications/" rel="canonical"/><meta content="website" property="og:type"/><meta content="OMLS Group" property="og:site_name"/><meta content="Publications · OMLS Group, University of Basel" property="og:title"/><meta content="Papers by the OMLS group at the University of Basel on optimization, SDE models of optimizers, deep learning theory, distributed and private training, LLMs and quantum machine learning." property="og:description"/><meta content="https://omls-group.github.io/dmi-omlsgroup.github.io/publications/" property="og:url"/><meta content="https://omls-group.github.io/dmi-omlsgroup.github.io/og-image.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/>
+<title>Publications · OMLS Group, University of Basel</title><meta content="Papers by the OMLS group at the University of Basel on optimization, SDE models of optimizers, deep learning theory, distributed and private training, LLMs and quantum machine learning." name="description"/><link href="https://omls-group.github.io/publications/" rel="canonical"/><meta content="website" property="og:type"/><meta content="OMLS Group" property="og:site_name"/><meta content="Publications · OMLS Group, University of Basel" property="og:title"/><meta content="Papers by the OMLS group at the University of Basel on optimization, SDE models of optimizers, deep learning theory, distributed and private training, LLMs and quantum machine learning." property="og:description"/><meta content="https://omls-group.github.io/publications/" property="og:url"/><meta content="https://omls-group.github.io/og-image.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/>
 <script>try{var t=localStorage.getItem("omls-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -16,9 +16,9 @@
  "@context": "https://schema.org",
  "@type": "CollectionPage",
  "name": "Publications of the OMLS group",
- "url": "https://omls-group.github.io/dmi-omlsgroup.github.io/publications/",
+ "url": "https://omls-group.github.io/publications/",
  "about": {
-  "@id": "https://omls-group.github.io/dmi-omlsgroup.github.io/#group"
+  "@id": "https://omls-group.github.io/#group"
  },
  "mainEntity": {
   "@type": "ItemList",
@@ -26,6 +26,52 @@
    {
     "@type": "ListItem",
     "position": 1,
+    "item": {
+     "@type": "ScholarlyArticle",
+     "headline": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+     "name": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Andrea Miele"
+      },
+      {
+       "@type": "Person",
+       "name": "Robin Faro"
+      },
+      {
+       "@type": "Person",
+       "name": "Riccardo Tripodi"
+      },
+      {
+       "@type": "Person",
+       "name": "Kimon Protopapas"
+      },
+      {
+       "@type": "Person",
+       "name": "Aurelien Lucchi"
+      },
+      {
+       "@type": "Person",
+       "name": "Ilija Bogunovic"
+      }
+     ],
+     "datePublished": "2026",
+     "keywords": "Diffusion models, LLMs",
+     "url": "https://basil.rhinelab.ai",
+     "sameAs": [
+      "https://huggingface.co/collections/Rhine-AI/basil",
+      "https://github.com/Rhine-AI-Lab/basil"
+     ],
+     "publication": {
+      "@type": "PublicationEvent",
+      "name": "Model release"
+     }
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Bench the Weights: Can AI Agents Debug Neural Networks?",
@@ -54,8 +100,9 @@
      ],
      "datePublished": "2026",
      "keywords": "LLMs",
-     "url": "https://rhinelab.ai/blog/bench-the-weights/",
+     "url": "https://arxiv.org/abs/2611.37936",
      "sameAs": [
+      "https://rhinelab.ai/blog/bench-the-weights/",
       "https://benchtheweights.com",
       "https://github.com/Rhine-AI-Lab/BenchTheWeights"
      ],
@@ -67,7 +114,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 2,
+    "position": 3,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Frontier Learning: Training LLM Reasoners at the Edge of Capability",
@@ -97,7 +144,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 3,
+    "position": 4,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Loopholing All the Way: Language Modeling with pure Self-Conditioning",
@@ -154,7 +201,41 @@
    },
    {
     "@type": "ListItem",
-    "position": 4,
+    "position": 5,
+    "item": {
+     "@type": "ScholarlyArticle",
+     "headline": "Shaping double descent in quantum extreme learning through model design",
+     "name": "Shaping double descent in quantum extreme learning through model design",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Sabri Meyer"
+      },
+      {
+       "@type": "Person",
+       "name": "Ege Yilmaz"
+      },
+      {
+       "@type": "Person",
+       "name": "Aurelien Lucchi"
+      },
+      {
+       "@type": "Person",
+       "name": "Francesco Tacchino"
+      },
+      {
+       "@type": "Person",
+       "name": "Francesco Scala"
+      }
+     ],
+     "datePublished": "2026",
+     "keywords": "Quantum ML, Generalization",
+     "url": "https://arxiv.org/abs/2610.06581"
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 6,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity",
@@ -195,7 +276,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 5,
+    "position": 7,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Beyond a Single Explanation of the Adam-SGD Gap",
@@ -240,7 +321,77 @@
    },
    {
     "@type": "ListItem",
-    "position": 6,
+    "position": 8,
+    "item": {
+     "@type": "ScholarlyArticle",
+     "headline": "Noise-induced equalization in quantum learning models",
+     "name": "Noise-induced equalization in quantum learning models",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Francesco Scala"
+      },
+      {
+       "@type": "Person",
+       "name": "Giacomo Guarnieri"
+      },
+      {
+       "@type": "Person",
+       "name": "Aurelien Lucchi"
+      }
+     ],
+     "datePublished": "2026",
+     "keywords": "Quantum ML, Generalization",
+     "url": "https://arxiv.org/abs/2511.09428",
+     "sameAs": [
+      "https://doi.org/10.1088/2058-9565/ae9265"
+     ],
+     "publication": {
+      "@type": "PublicationEvent",
+      "name": "Quantum Science and Technology"
+     }
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 9,
+    "item": {
+     "@type": "ScholarlyArticle",
+     "headline": "Gradient scalability and Taylor surrogation of quantum cost landscapes",
+     "name": "Gradient scalability and Taylor surrogation of quantum cost landscapes",
+     "author": [
+      {
+       "@type": "Person",
+       "name": "Sabri Meyer"
+      },
+      {
+       "@type": "Person",
+       "name": "Francesco Scala"
+      },
+      {
+       "@type": "Person",
+       "name": "Francesco Tacchino"
+      },
+      {
+       "@type": "Person",
+       "name": "Aurelien Lucchi"
+      }
+     ],
+     "datePublished": "2026",
+     "keywords": "Quantum ML, Training dynamics",
+     "url": "https://arxiv.org/abs/2507.06344",
+     "sameAs": [
+      "https://doi.org/10.1103/l9bp-dccf"
+     ],
+     "publication": {
+      "@type": "PublicationEvent",
+      "name": "Physical Review Research"
+     }
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 10,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach",
@@ -285,7 +436,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 7,
+    "position": 11,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Multi-Task GRPO: Reliable LLM Reasoning Across Tasks",
@@ -339,7 +490,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 8,
+    "position": 12,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions",
@@ -384,7 +535,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 9,
+    "position": 13,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "On the Role of Batch Size in Stochastic Conditional Gradient Methods",
@@ -429,7 +580,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 10,
+    "position": 14,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Non-Euclidean Gradient Descent Operates at the Edge of Stability",
@@ -466,7 +617,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 11,
+    "position": 15,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Optimizer choice matters for the emergence of Neural Collapse",
@@ -503,7 +654,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 12,
+    "position": 16,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Why Do We Need Warm-up? A Theoretical Perspective",
@@ -536,7 +687,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 13,
+    "position": 17,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective",
@@ -577,33 +728,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 14,
-    "item": {
-     "@type": "ScholarlyArticle",
-     "headline": "Improving Quantum Neural Networks exploration by Noise-Induced Equalization",
-     "name": "Improving Quantum Neural Networks exploration by Noise-Induced Equalization",
-     "author": [
-      {
-       "@type": "Person",
-       "name": "Francesco Scala"
-      },
-      {
-       "@type": "Person",
-       "name": "Giacomo Guarnieri"
-      },
-      {
-       "@type": "Person",
-       "name": "Aurelien Lucchi"
-      }
-     ],
-     "datePublished": "2025",
-     "keywords": "Quantum ML",
-     "url": "https://arxiv.org/abs/2511.09428"
-    }
-   },
-   {
-    "@type": "ListItem",
-    "position": 15,
+    "position": 18,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Sharp Generalization Bounds for Foundation Models with Asymmetric Randomized Low-Rank Adapters",
@@ -633,37 +758,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 16,
-    "item": {
-     "@type": "ScholarlyArticle",
-     "headline": "Trainability of Quantum Models Beyond Known Classical Simulability",
-     "name": "Trainability of Quantum Models Beyond Known Classical Simulability",
-     "author": [
-      {
-       "@type": "Person",
-       "name": "Sabri Meyer"
-      },
-      {
-       "@type": "Person",
-       "name": "Francesco Scala"
-      },
-      {
-       "@type": "Person",
-       "name": "Francesco Tacchino"
-      },
-      {
-       "@type": "Person",
-       "name": "Aurelien Lucchi"
-      }
-     ],
-     "datePublished": "2025",
-     "keywords": "Quantum ML",
-     "url": "https://arxiv.org/abs/2507.06344"
-    }
-   },
-   {
-    "@type": "ListItem",
-    "position": 17,
+    "position": 19,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Beyond Universal Approximation Theorems: Algorithmic Uniform Approximation by Neural Networks Trained with Noisy Data",
@@ -689,7 +784,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 18,
+    "position": 20,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Enhancing Optimizer Stability: Momentum Adaptation of the NGN Step-size",
@@ -726,7 +821,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 19,
+    "position": 21,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy",
@@ -763,7 +858,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 20,
+    "position": 22,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Safe-EF: Error Feedback for Nonsmooth Constrained Optimization",
@@ -796,7 +891,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 21,
+    "position": 23,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach",
@@ -829,7 +924,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 22,
+    "position": 24,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs",
@@ -866,7 +961,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 23,
+    "position": 25,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise",
@@ -911,7 +1006,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 24,
+    "position": 26,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Loss Landscape Characterization of Neural Networks without Over-Parametrization",
@@ -948,7 +1043,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 25,
+    "position": 27,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Theoretical characterisation of the Gauss-Newton conditioning in Neural Networks",
@@ -981,7 +1076,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 26,
+    "position": 28,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "A Comprehensive Analysis on the Learning Curve in Kernel Ridge Regression",
@@ -1018,7 +1113,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 27,
+    "position": 29,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Cubic regularized subspace Newton for non-convex optimization",
@@ -1051,7 +1146,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 28,
+    "position": 30,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Towards Faster Decentralized Stochastic Optimization with Communication Compression",
@@ -1084,7 +1179,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 29,
+    "position": 31,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "SDEs for Minimax Optimization",
@@ -1125,7 +1220,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 30,
+    "position": 32,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "Characterizing overfitting in kernel ridgeless regression through the eigenspectrum",
@@ -1162,7 +1257,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 31,
+    "position": 33,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "EControl: Fast Distributed Optimization with Compression and Error Control",
@@ -1195,7 +1290,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 32,
+    "position": 34,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "AsGrad: A Sharp Unified Analysis of Asynchronous-SGD Algorithms",
@@ -1228,7 +1323,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 33,
+    "position": 35,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "A theoretical analysis of the test error of finite-rank kernel ridge regression",
@@ -1269,7 +1364,7 @@
    },
    {
     "@type": "ListItem",
-    "position": 34,
+    "position": 36,
     "item": {
      "@type": "ScholarlyArticle",
      "headline": "An SDE for Modeling SAM: Theory and Insights",
@@ -1350,9 +1445,9 @@
 <div class="tools">
 <input aria-label="Search publications" class="search" id="pub-search" placeholder="Search title, author or venue" type="search"/>
 <div aria-label="Filter by year" class="chips" id="pub-years" role="group"><button aria-pressed="true" class="chip" data-year="All" type="button">All</button><button aria-pressed="false" class="chip" data-year="2026" type="button">2026</button><button aria-pressed="false" class="chip" data-year="2025" type="button">2025</button><button aria-pressed="false" class="chip" data-year="2024" type="button">2024</button><button aria-pressed="false" class="chip" data-year="2023" type="button">2023</button></div>
-<div class="note" id="pub-count" role="status">Showing 34 of 34 papers</div>
+<div class="note" id="pub-count" role="status">Showing 36 of 36 papers</div>
 </div>
-<div id="pub-list"><h2 class="year-head">2026</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://rhinelab.ai/blog/bench-the-weights/" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/bench-the-weights.jpg" width="320"/></a><div class="pbody"><div class="venue">Technical report<span class="ptags"><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Bench the Weights: Can AI Agents Debug Neural Networks?</h3><p class="authors"><a class="me" href="team/robin-faro/">Robin Faro</a>*, <a class="me" href="team/antonio-lopardo/">Antonio Lopardo</a>*, Andrea Miele*, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Ilija Bogunovic</p><div class="links-row"><a href="https://rhinelab.ai/blog/bench-the-weights/" rel="noopener" target="_blank">Blog ↗</a><a href="https://benchtheweights.com" rel="noopener" target="_blank">Leaderboard ↗</a><a href="https://github.com/Rhine-AI-Lab/BenchTheWeights" rel="noopener" target="_blank">Code ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2609.35426" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2609.35426.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Reinforcement learning" href="publications/?topic=Reinforcement%20learning">Reinforcement learning</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Frontier Learning: Training LLM Reasoners at the Edge of Capability</h3><p class="authors"><a class="me" href="team/robin-faro/">Robin Faro</a>, Shyam Sundhar Ramesh, Ilija Bogunovic, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2609.35426" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2610.30068" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2610.30068.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026 BeNTo Workshop<span class="oral">Oral</span><span class="ptags"><a data-topic="Diffusion models" href="publications/?topic=Diffusion%20models">Diffusion models</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Loopholing All the Way: Language Modeling with pure Self-Conditioning</h3><p class="authors">Adrien Deschenaux*, <a class="me" href="team/nadezhda-ilieva/">Nadezhda Ilieva</a>*, Justin Deschenaux*, Manuel Madeira, Dorina Thanou, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto, Caglar Gulcehre, Pascal Frossard</p><div class="links-row"><a href="https://arxiv.org/pdf/2610.30068" rel="noopener" target="_blank">arXiv ↗</a><a href="https://bento-neurips.github.io/#home" rel="noopener" target="_blank">Workshop ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2607.14731" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2607.14731.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity</h3><p class="authors">Kumar Kshitij Patel*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Sebastian Stich, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Lingxiao Wang</p><div class="links-row"><a href="https://arxiv.org/pdf/2607.14731" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=u0RipLyQNB" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2606.14259" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2606.14259.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026<span class="ptags"><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Beyond a Single Explanation of the Adam-SGD Gap</h3><p class="authors">Chenxiang Zhang*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, <a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Jun Pang, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto</p><div class="links-row"><a href="https://arxiv.org/pdf/2606.14259" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=gs38iA3FeE" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2506.00181" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2506.00181.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, Eduard Gorbunov, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto</p><div class="links-row"><a href="https://arxiv.org/pdf/2506.00181" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=Pmsc4yytlf" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2602.05547" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2602.05547.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Reinforcement learning" href="publications/?topic=Reinforcement%20learning">Reinforcement learning</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Multi-Task GRPO: Reliable LLM Reasoning Across Tasks</h3><p class="authors">Shyam Sundhar Ramesh, Xiaotong Ji, Matthieu Zimmer, Sangwoong Yoon, Zhiyong Wang, Haitham Bou Ammar, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Ilija Bogunovic</p><div class="links-row"><a href="https://arxiv.org/abs/2602.05547" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=zA3KhRZ9A5" rel="noopener" target="_blank">OpenReview ↗</a><a href="https://github.com/rsshyam/MT-GRPO" rel="noopener" target="_blank">Code ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.23472" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.23472.jpg" width="320"/></a><div class="pbody"><div class="venue">UAI 2026<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Grigory Malinovsky, Alexander Gaponov, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Peter Richtárik, Eduard Gorbunov</p><div class="links-row"><a href="https://arxiv.org/abs/2603.23472" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=pEUxsRj5F4" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.21191" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.21191.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>On the Role of Batch Size in Stochastic Conditional Gradient Methods</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Roman Machacek, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antony Silveti-Falls, Eduard Gorbunov, Volkan Cevher</p><div class="links-row"><a href="https://arxiv.org/abs/2603.21191" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=yTFTLj7MoN" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.05002" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.05002.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="oral">Oral</span><span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Non-Euclidean Gradient Descent Operates at the Edge of Stability</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Michael Crawshaw, Jeremy Cohen, Robert Gower</p><div class="links-row"><a href="https://arxiv.org/abs/2603.05002" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=v0STwakyk5" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2602.16642" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2602.16642.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Optimizer choice matters for the emergence of Neural Collapse</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, Wojciech Masarczyk, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2602.16642" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=9EPYWJrib1" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><h2 class="year-head">2025</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2510.03164" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2510.03164.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Why Do We Need Warm-up? A Theoretical Perspective</h3><p class="authors"><a class="me" href="team/foivos-alimisis/">Foivos Alimisis</a>*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2510.03164" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=a6fo32UnpU" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.03226" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.03226.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2026<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Alessandro Stanghellini, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasia Koloskova</p><div class="links-row"><a href="https://arxiv.org/abs/2603.03226" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=hSpA4DAoMk" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2511.09428" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2511.09428.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Quantum ML" href="publications/?topic=Quantum%20ML">Quantum ML</a></span></div><h3>Improving Quantum Neural Networks exploration by Noise-Induced Equalization</h3><p class="authors"><a class="me" href="team/francesco-scala/">Francesco Scala</a>, Giacomo Guarnieri, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2511.09428" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2506.14530" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2506.14530.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Sharp Generalization Bounds for Foundation Models with Asymmetric Randomized Low-Rank Adapters</h3><p class="authors">Anastasis Kratsios, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Haitz Sáez de Ocáriz Borde</p><div class="links-row"><a href="https://arxiv.org/abs/2506.14530" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2507.06344" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2507.06344.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Quantum ML" href="publications/?topic=Quantum%20ML">Quantum ML</a></span></div><h3>Trainability of Quantum Models Beyond Known Classical Simulability</h3><p class="authors"><a class="me" href="team/sabri-meyer/">Sabri Meyer</a>, <a class="me" href="team/francesco-scala/">Francesco Scala</a>, Francesco Tacchino, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2507.06344" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2509.00924" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2509.00924.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Beyond Universal Approximation Theorems: Algorithmic Uniform Approximation by Neural Networks Trained with Noisy Data</h3><p class="authors">Anastasis Kratsios, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, Daniel Roy</p><div class="links-row"><a href="https://arxiv.org/abs/2509.00924" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2508.15071" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2508.15071.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2025<span class="ptags"><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Enhancing Optimizer Stability: Momentum Adaptation of the NGN Step-size</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Niccolò Ajroldi, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2508.15071" rel="noopener" target="_blank">arXiv ↗</a><a href="https://rustem-islamov.github.io/publication/25_ngnm/" rel="noopener" target="_blank">Publication page ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2502.11682" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2502.11682.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Samuel Horvàth, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Peter Richtàrik, Eduard Gorbunov</p><div class="links-row"><a href="https://arxiv.org/abs/2502.11682" rel="noopener" target="_blank">arXiv ↗</a><a href="https://rustem-islamov.github.io/publication/25_clip21m/" rel="noopener" target="_blank">Project page ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2505.06053" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2505.06053.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2025<span class="ptags"><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>Safe-EF: Error Feedback for Nonsmooth Constrained Optimization</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Yarden As, Ilyas Fatkhullin</p><div class="links-row"><a href="https://arxiv.org/abs/2505.06053" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=9D5aM5LQ3Y" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><div aria-hidden="true" class="thumb empty"></div><div class="pbody"><div class="venue">ICML 2025 HiLD Workshop<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Antonio Orvieto, Eduard Gorbunov</p></div></article><h2 class="year-head">2024</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2502.17009" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2502.17009.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2025<span class="oral">Oral</span><span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2502.17009" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=RRrftHtEfK" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2411.15958" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2411.15958.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2025<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Tianlin Liu, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2411.15958" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=ww3CLRhF1v" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2410.12455" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2410.12455.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>Loss Landscape Characterization of Neural Networks without Over-Parametrization</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Niccolò Ajroldi, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2410.12455" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=h0a3p5WtXU" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2411.02139" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2411.02139.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Second-order methods" href="publications/?topic=Second-order%20methods">Second-order methods</a><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>Theoretical characterisation of the Gauss-Newton conditioning in Neural Networks</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, Sidak Pal Singh, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/pdf/2411.02139" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=fpOnUMjLiO" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2410.17796" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2410.17796.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>A Comprehensive Analysis on the Learning Curve in Kernel Ridge Regression</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2410.17796" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=IMlDpZmLnL" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2406.16666" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2406.16666.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2025<span class="oral">Oral</span><span class="ptags"><a data-topic="Second-order methods" href="publications/?topic=Second-order%20methods">Second-order methods</a></span></div><h3>Cubic regularized subspace Newton for non-convex optimization</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Nikita Doikov</p><div class="links-row"><a href="https://arxiv.org/abs/2406.16666" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=FI1Q9Bi4rH" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2405.20114" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2405.20114.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2025<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>Towards Faster Decentralized Stochastic Optimization with Communication Compression</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Yuan Gao*, Sebastian U Stich</p><div class="links-row"><a href="https://arxiv.org/abs/2405.20114" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=CMMpcs9prj" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2402.12508" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2402.12508.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2024<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a></span></div><h3>SDEs for Minimax Optimization</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Antonio Orvieto, Hans Kersting, Frank Proske, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2402.12508" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v238/monzio-compagnoni24a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2402.01297" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2402.01297.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2024<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Characterizing overfitting in kernel ridgeless regression through the eigenspectrum</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2402.01297" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=DRBgNQ2N7U" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><h2 class="year-head">2023</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2311.05645" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2311.05645.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2024<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>EControl: Fast Distributed Optimization with Compression and Error Control</h3><p class="authors">Yuan Gao*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Sebastian Stich</p><div class="links-row"><a href="https://arxiv.org/abs/2311.05645" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=lsvlvWB9vz" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2310.20452" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2310.20452.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2024<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>AsGrad: A Sharp Unified Analysis of Asynchronous-SGD Algorithms</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Mher Safaryan, Dan Alistarh</p><div class="links-row"><a href="https://arxiv.org/abs/2310.20452" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v238/islamov24a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2310.00987" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2310.00987.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2023<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>A theoretical analysis of the test error of finite-rank kernel ridge regression</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, Ivan Dokmanić, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2310.00987" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/0f580c1ace3b857a390575ca42de7938-Abstract-Conference.html" rel="noopener" target="_blank">NeurIPS ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2301.08203" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2301.08203.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2023<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>An SDE for Modeling SAM: Theory and Insights</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Luca Biggio, Antonio Orvieto, Frank Norbert Proske, Hans Kersting, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2301.08203" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v202/monzio-compagnoni23a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article></div>
+<div id="pub-list"><h2 class="year-head">2026</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://basil.rhinelab.ai" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/basil.jpg" width="320"/></a><div class="pbody"><div class="venue">Model release<span class="ptags"><a data-topic="Diffusion models" href="publications/?topic=Diffusion%20models">Diffusion models</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</h3><p class="authors">Andrea Miele, <a class="me" href="team/robin-faro/">Robin Faro</a>, Riccardo Tripodi, Kimon Protopapas, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Ilija Bogunovic</p><div class="links-row"><a href="https://basil.rhinelab.ai" rel="noopener" target="_blank">Website ↗</a><a href="https://huggingface.co/collections/Rhine-AI/basil" rel="noopener" target="_blank">Weights ↗</a><a href="https://github.com/Rhine-AI-Lab/basil" rel="noopener" target="_blank">Code ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2611.37936" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2611.37936.jpg" width="320"/></a><div class="pbody"><div class="venue">Technical report<span class="ptags"><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Bench the Weights: Can AI Agents Debug Neural Networks?</h3><p class="authors"><a class="me" href="team/robin-faro/">Robin Faro</a>*, <a class="me" href="team/antonio-lopardo/">Antonio Lopardo</a>*, Andrea Miele*, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Ilija Bogunovic</p><div class="links-row"><a href="https://arxiv.org/abs/2611.37936" rel="noopener" target="_blank">arXiv ↗</a><a href="https://rhinelab.ai/blog/bench-the-weights/" rel="noopener" target="_blank">Blog ↗</a><a href="https://benchtheweights.com" rel="noopener" target="_blank">Leaderboard ↗</a><a href="https://github.com/Rhine-AI-Lab/BenchTheWeights" rel="noopener" target="_blank">Code ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2609.35426" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2609.35426.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Reinforcement learning" href="publications/?topic=Reinforcement%20learning">Reinforcement learning</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Frontier Learning: Training LLM Reasoners at the Edge of Capability</h3><p class="authors"><a class="me" href="team/robin-faro/">Robin Faro</a>, Shyam Sundhar Ramesh, Ilija Bogunovic, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2609.35426" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2610.30068" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2610.30068.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026 BeNTo Workshop<span class="oral">Oral</span><span class="ptags"><a data-topic="Diffusion models" href="publications/?topic=Diffusion%20models">Diffusion models</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Loopholing All the Way: Language Modeling with pure Self-Conditioning</h3><p class="authors">Adrien Deschenaux*, <a class="me" href="team/nadezhda-ilieva/">Nadezhda Ilieva</a>*, Justin Deschenaux*, Manuel Madeira, Dorina Thanou, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto, Caglar Gulcehre, Pascal Frossard</p><div class="links-row"><a href="https://arxiv.org/pdf/2610.30068" rel="noopener" target="_blank">arXiv ↗</a><a href="https://bento-neurips.github.io/#home" rel="noopener" target="_blank">Workshop ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2610.06581" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2610.06581.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Quantum ML" href="publications/?topic=Quantum%20ML">Quantum ML</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Shaping double descent in quantum extreme learning through model design</h3><p class="authors"><a class="me" href="team/sabri-meyer/">Sabri Meyer</a>, Ege Yilmaz, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Francesco Tacchino, <a class="me" href="team/francesco-scala/">Francesco Scala</a></p><div class="links-row"><a href="https://arxiv.org/abs/2610.06581" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2607.14731" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2607.14731.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity</h3><p class="authors">Kumar Kshitij Patel*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Sebastian Stich, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Lingxiao Wang</p><div class="links-row"><a href="https://arxiv.org/pdf/2607.14731" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=u0RipLyQNB" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2606.14259" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2606.14259.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2026<span class="ptags"><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Beyond a Single Explanation of the Adam-SGD Gap</h3><p class="authors">Chenxiang Zhang*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, <a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Jun Pang, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto</p><div class="links-row"><a href="https://arxiv.org/pdf/2606.14259" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=gs38iA3FeE" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2511.09428" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2511.09428.jpg" width="320"/></a><div class="pbody"><div class="venue">Quantum Science and Technology<span class="ptags"><a data-topic="Quantum ML" href="publications/?topic=Quantum%20ML">Quantum ML</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Noise-induced equalization in quantum learning models</h3><p class="authors"><a class="me" href="team/francesco-scala/">Francesco Scala</a>, Giacomo Guarnieri, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2511.09428" rel="noopener" target="_blank">arXiv ↗</a><a href="https://doi.org/10.1088/2058-9565/ae9265" rel="noopener" target="_blank">Journal ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2507.06344" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2507.06344.jpg" width="320"/></a><div class="pbody"><div class="venue">Physical Review Research<span class="ptags"><a data-topic="Quantum ML" href="publications/?topic=Quantum%20ML">Quantum ML</a><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Gradient scalability and Taylor surrogation of quantum cost landscapes</h3><p class="authors"><a class="me" href="team/sabri-meyer/">Sabri Meyer</a>, <a class="me" href="team/francesco-scala/">Francesco Scala</a>, Francesco Tacchino, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2507.06344" rel="noopener" target="_blank">arXiv ↗</a><a href="https://doi.org/10.1103/l9bp-dccf" rel="noopener" target="_blank">Journal ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2506.00181" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2506.00181.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, Eduard Gorbunov, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antonio Orvieto</p><div class="links-row"><a href="https://arxiv.org/pdf/2506.00181" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=Pmsc4yytlf" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2602.05547" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2602.05547.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Reinforcement learning" href="publications/?topic=Reinforcement%20learning">Reinforcement learning</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Multi-Task GRPO: Reliable LLM Reasoning Across Tasks</h3><p class="authors">Shyam Sundhar Ramesh, Xiaotong Ji, Matthieu Zimmer, Sangwoong Yoon, Zhiyong Wang, Haitham Bou Ammar, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Ilija Bogunovic</p><div class="links-row"><a href="https://arxiv.org/abs/2602.05547" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=zA3KhRZ9A5" rel="noopener" target="_blank">OpenReview ↗</a><a href="https://github.com/rsshyam/MT-GRPO" rel="noopener" target="_blank">Code ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.23472" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.23472.jpg" width="320"/></a><div class="pbody"><div class="venue">UAI 2026<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Grigory Malinovsky, Alexander Gaponov, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Peter Richtárik, Eduard Gorbunov</p><div class="links-row"><a href="https://arxiv.org/abs/2603.23472" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=pEUxsRj5F4" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.21191" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.21191.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>On the Role of Batch Size in Stochastic Conditional Gradient Methods</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Roman Machacek, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Antony Silveti-Falls, Eduard Gorbunov, Volkan Cevher</p><div class="links-row"><a href="https://arxiv.org/abs/2603.21191" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=yTFTLj7MoN" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.05002" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.05002.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="oral">Oral</span><span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Non-Euclidean Gradient Descent Operates at the Edge of Stability</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Michael Crawshaw, Jeremy Cohen, Robert Gower</p><div class="links-row"><a href="https://arxiv.org/abs/2603.05002" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=v0STwakyk5" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2602.16642" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2602.16642.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Optimizer choice matters for the emergence of Neural Collapse</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, Wojciech Masarczyk, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2602.16642" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=9EPYWJrib1" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><h2 class="year-head">2025</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2510.03164" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2510.03164.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2026<span class="ptags"><a data-topic="Training dynamics" href="publications/?topic=Training%20dynamics">Training dynamics</a></span></div><h3>Why Do We Need Warm-up? A Theoretical Perspective</h3><p class="authors"><a class="me" href="team/foivos-alimisis/">Foivos Alimisis</a>*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2510.03164" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=a6fo32UnpU" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2603.03226" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2603.03226.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2026<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Alessandro Stanghellini, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasia Koloskova</p><div class="links-row"><a href="https://arxiv.org/abs/2603.03226" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=hSpA4DAoMk" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2506.14530" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2506.14530.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a><a data-topic="LLMs" href="publications/?topic=LLMs">LLMs</a></span></div><h3>Sharp Generalization Bounds for Foundation Models with Asymmetric Randomized Low-Rank Adapters</h3><p class="authors">Anastasis Kratsios, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Haitz Sáez de Ocáriz Borde</p><div class="links-row"><a href="https://arxiv.org/abs/2506.14530" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2509.00924" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2509.00924.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Beyond Universal Approximation Theorems: Algorithmic Uniform Approximation by Neural Networks Trained with Noisy Data</h3><p class="authors">Anastasis Kratsios, <a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, Daniel Roy</p><div class="links-row"><a href="https://arxiv.org/abs/2509.00924" rel="noopener" target="_blank">arXiv ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2508.15071" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2508.15071.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2025<span class="ptags"><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Enhancing Optimizer Stability: Momentum Adaptation of the NGN Step-size</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Niccolò Ajroldi, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2508.15071" rel="noopener" target="_blank">arXiv ↗</a><a href="https://rustem-islamov.github.io/publication/25_ngnm/" rel="noopener" target="_blank">Publication page ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2502.11682" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2502.11682.jpg" width="320"/></a><div class="pbody"><div class="venue">Preprint<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Privacy" href="publications/?topic=Privacy">Privacy</a></span></div><h3>Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Samuel Horvàth, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Peter Richtàrik, Eduard Gorbunov</p><div class="links-row"><a href="https://arxiv.org/abs/2502.11682" rel="noopener" target="_blank">arXiv ↗</a><a href="https://rustem-islamov.github.io/publication/25_clip21m/" rel="noopener" target="_blank">Project page ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2505.06053" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2505.06053.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2025<span class="ptags"><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>Safe-EF: Error Feedback for Nonsmooth Constrained Optimization</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Yarden As, Ilyas Fatkhullin</p><div class="links-row"><a href="https://arxiv.org/abs/2505.06053" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=9D5aM5LQ3Y" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><div aria-hidden="true" class="thumb empty"></div><div class="pbody"><div class="venue">ICML 2025 HiLD Workshop<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Antonio Orvieto, Eduard Gorbunov</p></div></article><h2 class="year-head">2024</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2502.17009" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2502.17009.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2025<span class="oral">Oral</span><span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2502.17009" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=RRrftHtEfK" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2411.15958" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2411.15958.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2025<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Adaptive methods" href="publications/?topic=Adaptive%20methods">Adaptive methods</a></span></div><h3>Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Tianlin Liu, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Frank Norbert Proske, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2411.15958" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=ww3CLRhF1v" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2410.12455" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2410.12455.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>Loss Landscape Characterization of Neural Networks without Over-Parametrization</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Niccolò Ajroldi, Antonio Orvieto, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2410.12455" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=h0a3p5WtXU" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2411.02139" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2411.02139.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Second-order methods" href="publications/?topic=Second-order%20methods">Second-order methods</a><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>Theoretical characterisation of the Gauss-Newton conditioning in Neural Networks</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, Sidak Pal Singh, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/pdf/2411.02139" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=fpOnUMjLiO" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2410.17796" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2410.17796.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2024<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>A Comprehensive Analysis on the Learning Curve in Kernel Ridge Regression</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2410.17796" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=IMlDpZmLnL" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2406.16666" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2406.16666.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2025<span class="oral">Oral</span><span class="ptags"><a data-topic="Second-order methods" href="publications/?topic=Second-order%20methods">Second-order methods</a></span></div><h3>Cubic regularized subspace Newton for non-convex optimization</h3><p class="authors"><a class="me" href="team/jim-zhao/">Jim Zhao</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Nikita Doikov</p><div class="links-row"><a href="https://arxiv.org/abs/2406.16666" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=FI1Q9Bi4rH" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2405.20114" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2405.20114.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2025<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>Towards Faster Decentralized Stochastic Optimization with Communication Compression</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Yuan Gao*, Sebastian U Stich</p><div class="links-row"><a href="https://arxiv.org/abs/2405.20114" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=CMMpcs9prj" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2402.12508" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2402.12508.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2024<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a></span></div><h3>SDEs for Minimax Optimization</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Antonio Orvieto, Hans Kersting, Frank Proske, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2402.12508" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v238/monzio-compagnoni24a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2402.01297" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2402.01297.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2024<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>Characterizing overfitting in kernel ridgeless regression through the eigenspectrum</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2402.01297" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=DRBgNQ2N7U" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><h2 class="year-head">2023</h2><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2311.05645" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2311.05645.jpg" width="320"/></a><div class="pbody"><div class="venue">ICLR 2024<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a><a data-topic="Compression" href="publications/?topic=Compression">Compression</a></span></div><h3>EControl: Fast Distributed Optimization with Compression and Error Control</h3><p class="authors">Yuan Gao*, <a class="me" href="team/rustem-islamov/">Rustem Islamov</a>*, Sebastian Stich</p><div class="links-row"><a href="https://arxiv.org/abs/2311.05645" rel="noopener" target="_blank">arXiv ↗</a><a href="https://openreview.net/forum?id=lsvlvWB9vz" rel="noopener" target="_blank">OpenReview ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2310.20452" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2310.20452.jpg" width="320"/></a><div class="pbody"><div class="venue">AISTATS 2024<span class="ptags"><a data-topic="Distributed optimization" href="publications/?topic=Distributed%20optimization">Distributed optimization</a></span></div><h3>AsGrad: A Sharp Unified Analysis of Asynchronous-SGD Algorithms</h3><p class="authors"><a class="me" href="team/rustem-islamov/">Rustem Islamov</a>, Mher Safaryan, Dan Alistarh</p><div class="links-row"><a href="https://arxiv.org/abs/2310.20452" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v238/islamov24a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2310.00987" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2310.00987.jpg" width="320"/></a><div class="pbody"><div class="venue">NeurIPS 2023<span class="ptags"><a data-topic="Kernel methods" href="publications/?topic=Kernel%20methods">Kernel methods</a><a data-topic="Generalization" href="publications/?topic=Generalization">Generalization</a></span></div><h3>A theoretical analysis of the test error of finite-rank kernel ridge regression</h3><p class="authors"><a class="me" href="team/tin-sum-cheng/">Tin Sum Cheng</a>, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a>, Anastasis Kratsios, Ivan Dokmanić, David Belius</p><div class="links-row"><a href="https://arxiv.org/abs/2310.00987" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/0f580c1ace3b857a390575ca42de7938-Abstract-Conference.html" rel="noopener" target="_blank">NeurIPS ↗</a></div></div></article><article class="pub has-thumb"><a aria-hidden="true" class="thumb" href="https://arxiv.org/pdf/2301.08203" rel="noopener" tabindex="-1" target="_blank"><img alt="" height="414" loading="lazy" onerror="this.parentNode.classList.add('empty');this.remove()" src="thumbs/2301.08203.jpg" width="320"/></a><div class="pbody"><div class="venue">ICML 2023<span class="ptags"><a data-topic="SDEs" href="publications/?topic=SDEs">SDEs</a><a data-topic="Loss landscapes" href="publications/?topic=Loss%20landscapes">Loss landscapes</a></span></div><h3>An SDE for Modeling SAM: Theory and Insights</h3><p class="authors"><a class="me" href="team/enea-monzio-compagnoni/">Enea Monzio Compagnoni</a>, Luca Biggio, Antonio Orvieto, Frank Norbert Proske, Hans Kersting, <a class="me" href="team/aurelien-lucchi/">Aurelien Lucchi</a></p><div class="links-row"><a href="https://arxiv.org/abs/2301.08203" rel="noopener" target="_blank">arXiv ↗</a><a href="https://proceedings.mlr.press/v202/monzio-compagnoni23a.html" rel="noopener" target="_blank">Proceedings ↗</a></div></div></article></div>
 </div>
 </section>
 

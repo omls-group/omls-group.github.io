@@ -1,7 +1,7 @@
 # OMLS Group website
 
 Website of the Optimization for Machine Learning Systems group, University of Basel:
-https://omls-group.github.io/dmi-omlsgroup.github.io/
+https://omls-group.github.io/
 
 ## How the site is built
 

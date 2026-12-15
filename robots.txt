@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://omls-group.github.io/dmi-omlsgroup.github.io/sitemap.xml
+Sitemap: https://omls-group.github.io/sitemap.xml
