@@ -3,18 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Source template: tools/build.py turns this into one static page per route. Edit this file, not the generated index.html files. -->
+<!-- metadata -->
 <base href="../">
 <meta name="robots" content="noindex">
 <title>OMLS Group</title>
-<script>try{var t=localStorage.getItem("omls-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<meta name="description" content="OMLS Group (Optimization for Machine Learning Systems), Department of Mathematics and Computer Science, University of Basel.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261129a">
+<!-- end metadata -->
+<script>try{const t=localStorage.getItem("omls-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="bar">
     <a class="brand" href="./" aria-label="OMLS Group home">
@@ -40,19 +38,20 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <section class="page" id="page-home">
   <div class="hero-banner">
-    <canvas id="landscape" role="img" aria-label="Animation: SGD, SGD with momentum and Adam descending a non-convex loss landscape"></canvas>
+    <canvas id="landscape" role="img" aria-label="Illustration of SGD, SGD with momentum, Adam and a 1 × 2 Muon update on a non-convex loss landscape"></canvas>
     <div class="wrap hero">
       <div class="hero-text">
         <h1>Optimization for <em>Machine Learning Systems</em> group</h1>
-        <p class="lede">Our core research lies at the intersection between optimization and machine learning. We use optimization to understand deep learning models, and we design and analyze new methods for machine learning applications.</p>
+        <p class="lede">At the University of Basel, the OMLS group studies how deep neural networks learn. Led by Aurelien Lucchi, we design optimization methods for training them more efficiently.</p>
         <div class="cta"><a class="btn" href="publications/">Publications</a><a class="btn ghost" href="openings/">Join the group</a></div>
       </div>
     </div>
     <div class="hero-legend">
-      <span class="legend"><i style="--c:var(--o-sgd)"></i>SGD <i style="--c:var(--o-mom)"></i>SGD + momentum <i style="--c:var(--o-adam)"></i>Adam</span>
+      <span class="legend"><i style="--c:var(--o-sgd)"></i>SGD <i style="--c:var(--o-mom)"></i>SGD + momentum <i style="--c:var(--o-adam)"></i>Adam <i style="--c:var(--o-muon)"></i><span title="A one-row illustration of orthogonalized momentum">Muon (1 × 2)</span></span>
+      <button type="button" id="motion-toggle" aria-controls="landscape">Pause</button>
     </div>
   </div>
 
@@ -161,8 +160,9 @@
   <div class="wrap">
     <div class="page-head"><h1>Contact</h1></div>
     <div class="contact">
+      <noscript><p>Write to <a href="mailto:aurelien.lucchi@unibas.ch">aurelien.lucchi@unibas.ch</a> and attach any documents in your email app.</p></noscript>
       <form class="card contact-form" id="inquiry" novalidate>
-        <h3>Write to us</h3>
+        <h2>Write to us</h2>
         <div class="field"><label for="i-type">What is this about?</label><select id="i-type"></select></div>
         <p class="note" id="i-tip"></p>
         <div class="field-row"><div class="field"><label for="i-name">Your name</label><input id="i-name" type="text" autocomplete="name"></div>
@@ -175,12 +175,13 @@
       </form>
       <div class="contact-side">
         <div class="card map-card">
-          <iframe class="map" src="https://www.google.com/maps?q=Spiegelgasse+1,+4051+Basel,+Switzerland&amp;z=16&amp;output=embed" title="Map: Spiegelgasse 1, Basel" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe class="map" hidden data-src="https://www.google.com/maps?q=Spiegelgasse+1,+4051+Basel,+Switzerland&amp;z=16&amp;output=embed" title="Map: Spiegelgasse 1, Basel" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
           <div class="map-body">
             <div>
               <span class="mono">Address</span>
               <p class="addr"><b>OMLS Group</b><br>Department of Mathematics and Computer Science<br>University of Basel<br>Spiegelgasse 1, 4051 Basel, Switzerland</p>
             </div>
+            <button class="btn ghost" type="button" id="load-map">Load Google map</button>
             <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Spiegelgasse+1%2C+4051+Basel%2C+Switzerland" target="_blank" rel="noopener">Directions ↗</a>
           </div>
         </div>
@@ -201,7 +202,7 @@
 </main>
 
 <footer><div class="wrap"><span>OMLS Group · Optimization for Machine Learning Systems · University of Basel</span></div></footer>
-<script src="app.js?v=20261129a"></script>
-<script src="landscape.js?v=20261128c"></script>
+<!-- scripts -->
+<script src="app.js"></script>
 </body>
 </html>

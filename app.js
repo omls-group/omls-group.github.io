@@ -1,3 +1,4 @@
+// Build-time content and rendering only. Pages load site.js for interactive controls.
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -207,7 +208,6 @@
 
   /* ---------- helpers ---------- */
   const slug = n => n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  const state = { team: "All", news: "All", year: "All", q: "", topics: null, topicLabel: "" };
   const linksHTML = k => k && k.length ? `<div class="links-row">${k.map(x => `<a href="${x.u}" target="_blank" rel="noopener">${x.l} ↗</a>`).join("")}</div>` : "";
   // Highlight group members (current and alumni) in author lists, linking to their profiles.
   // Paper cards use full names; news items use surnames inside a trailing "(...)".
@@ -240,14 +240,15 @@
     if (o) { const id = o.u.split("id=")[1]; return { src: `thumbs/or-${id}.jpg`, href: `https://openreview.net/pdf?id=${id}` }; }
     return null;
   };
-  const thumbHTML = th => th ? `<a class="thumb" href="${th.href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${th.src}" alt="" loading="lazy" width="320" height="414" onerror="this.parentNode.classList.add('empty');this.remove()"></a>` : `<div class="thumb empty" aria-hidden="true"></div>`;
-  const pubHTML = p => { const th = thumbOf(p); return `<article class="pub has-thumb">${thumbHTML(th)}<div class="pbody"><div class="venue">${p.v || "Preprint"}${p.oral ? '<span class="oral">Oral</span>' : ""}<span class="ptags">${p.tags.map(t => `<a href="publications/?topic=${encodeURIComponent(t)}" data-topic="${t}">${t}</a>`).join("")}</span></div><h3>${p.t}</h3><p class="authors">${markAuthors(p.a)}</p>${linksHTML(p.k)}</div></article>`; };
+  const thumbHTML = th => th ? `<a class="thumb" href="${th.href}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${th.src}" alt="" loading="lazy" width="320" height="414"></a>` : `<div class="thumb empty" aria-hidden="true"></div>`;
+  const paperId = p => "paper-" + slug(thumbOf(p)?.src.split("/").pop().replace(/\.jpg$/, "") || p.t);
+  const pubHTML = p => { const th = thumbOf(p); return `<article id="${paperId(p)}" class="pub has-thumb" data-year="${p.y}" data-tags="${p.tags.join('|')}">${thumbHTML(th)}<div class="pbody"><div class="venue">${p.v || "Preprint"}${p.oral ? '<span class="oral">Oral</span>' : ""}<span class="ptags">${p.tags.map(t => `<a href="publications/?topic=${encodeURIComponent(t)}" data-topic="${t}">${t}</a>`).join("")}</span></div><h3><a class="plain" href="publications/#${paperId(p)}">${p.t}</a></h3><p class="authors">${markAuthors(p.a)}</p>${linksHTML(p.k)}</div></article>`; };
   // The newest item (first in NEWS) gets a pulsing dot and a "New" label.
-  const newsHTML = n => `<div class="nitem${n === NEWS[0] ? " latest" : ""}" style="--c:${n.c}"><div class="k">${n.k}${n === NEWS[0] ? '<span class="new">New</span>' : ""}</div><h3>${n.t}</h3>${n.p ? `<p>${n.p}</p>` : ""}${n.items ? `<ul>${n.items.map(i => `<li>${markNewsAuthors(i)}</li>`).join("")}</ul>` : ""}${linksHTML(n.links ? n.links.map(x => ({ l: x.l, u: x.u })) : null)}</div>`;
+  const newsHTML = n => `<div data-year="${n.y}" class="nitem${n === NEWS[0] ? " latest" : ""}" style="--c:${n.c}"><div class="k">${n.k}${n === NEWS[0] ? '<span class="new">New</span>' : ""}</div><h3>${n.t}</h3>${n.p ? `<p>${n.p}</p>` : ""}${n.items ? `<ul>${n.items.map(i => `<li>${markNewsAuthors(i)}</li>`).join("")}</ul>` : ""}${linksHTML(n.links)}</div>`;
   const chip = (label, pressed, attr) => `<button class="chip" type="button" aria-pressed="${pressed}" ${attr}>${label}</button>`;
 
   // Photo with initials underneath, shown if the photo is missing or fails to load
-  const avatarHTML = (m, size = "") => `<div class="avatar ${size}" aria-hidden="true"><span>${m.n.split(" ").map(s => s[0]).slice(0, 2).join("")}</span>${m.ph ? `<img src="${m.ph}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>`;
+  const avatarHTML = (m, size = "") => `<div class="avatar ${size}" aria-hidden="true"><span>${m.n.split(" ").map(s => s[0]).slice(0, 2).join("")}</span>${m.ph ? `<img src="${size === "xs" ? m.ph.replace("people/", "people/small/") : m.ph}" alt="" loading="lazy" decoding="async" width="${size === "xs" ? 80 : 400}" height="${size === "xs" ? 80 : 400}">` : ""}</div>`;
 
   /* ---------- renderers ---------- */
   // Research directions: a grid of cards, three per row on wide screens.
@@ -264,12 +265,11 @@
   }
   function renderTeam() {
     const groups = ["All", "Professor", "Postdocs", "PhD students", "Alumni"];
-    $("#team-filter").innerHTML = groups.map(g => chip(g, state.team === g, `data-team="${g}"`)).join("");
-    const TITLES2 = { "Professor": "Professor", "Postdocs": "Postdoctoral fellows", "PhD students": "PhD students", "Alumni": "Alumni" };
+    $("#team-filter").innerHTML = groups.map(g => chip(g, g === "All", `data-team="${g}"`)).join("");
     const card = (m, i) => {
       const a = AV[i % AV.length], url = memberURL(m), l = (m.links || [])[0];
       const tags = (m.interests || []).slice(0, 3);
-      return `<article class="tcard" style="--a1:${a[0]};--a2:${a[1]}">
+      return `<article data-role="${m.g}" class="tcard" style="--a1:${a[0]};--a2:${a[1]}">
         <a class="tphoto" href="${url}" tabindex="-1" aria-hidden="true">${avatarHTML(m, "fill")}</a>
         <div class="tbody">
           <h3><a class="plain" href="${url}">${m.n}</a></h3>
@@ -279,44 +279,38 @@
         </div>
       </article>`;
     };
-    const sel = state.team, cur = ["Professor", "Postdocs", "PhD students"];
+    const cur = ["Professor", "Postdocs", "PhD students"];
     const mem = gs => TEAM.map((m, i) => ({ m, i })).filter(({ m }) => gs.includes(m.g));
-    const sec = (title, list) => list.length ? `<section class="team-sec" aria-label="${title}"><h2>${title} <span class="count">${list.length}</span></h2><div class="grid g3">${list.map(({ m, i }) => card(m, i)).join("")}</div></section>` : "";
+    const sec = (title, list) => list.length ? `<section class="team-sec" aria-label="${title}"><h2>${title} <span class="count">${list.length}</span></h2><div class="grid">${list.map(({ m, i }) => card(m, i)).join("")}</div></section>` : "";
     // One continuous 3-per-row grid for current members (professor, postdocs, then PhD students); alumni below
-    $("#team-grid").innerHTML = sel === "All"
-      ? sec("Current members", mem(cur)) + sec("Alumni", mem(["Alumni"]))
-      : sec(TITLES2[sel], mem([sel]));
+    $("#team-grid").innerHTML = sec("Current members", mem(cur)) + sec("Alumni", mem(["Alumni"]));
   }
   function renderNews() {
-    const years = ["All", "2026", "2025", "2024"];
-    $("#news-filter").innerHTML = years.map(y => chip(y, state.news === y, `data-news="${y}"`)).join("");
+    const years = ["All", ...new Set(NEWS.map(n => String(n.y)))];
+    $("#news-filter").innerHTML = years.map(y => chip(y, y === "All", `data-news="${y}"`)).join("");
     // News page: newest first, one card per item on a timeline, with year headings
     let html = "", last = null;
-    NEWS.filter(n => state.news === "All" || String(n.y) === state.news).forEach(n => {
+    NEWS.forEach(n => {
       if (n.y !== last) { html += `<h2 class="yr">${n.y}</h2>`; last = n.y; }
       html += newsHTML(n);
     });
     $("#news-list").innerHTML = html;
   }
   function renderPubs() {
-    const years = ["All", "2026", "2025", "2024", "2023"];
-    $("#pub-years").innerHTML = years.map(y => chip(y, state.year === y, `data-year="${y}"`)).join("");
-    const q = state.q.toLowerCase();
-    const list = PUBS.filter(p => (state.year === "All" || String(p.y) === state.year) && (!state.topics || p.tags.some(t => state.topics.includes(t))) && (!q || (p.t + " " + p.a + " " + p.v + " " + p.tags.join(" ")).toLowerCase().includes(q)));
-    $("#pub-count").innerHTML = `Showing ${list.length} of ${PUBS.length} papers${state.topics ? ` on <b>${state.topicLabel}</b> <button class="chip clear" type="button" data-clear-topic>Clear ×</button>` : ""}`;
+    const years = ["All", ...new Set(PUBS.map(p => String(p.y)))];
+    $("#pub-years").innerHTML = years.map(y => chip(y, y === "All", `data-year="${y}"`)).join("");
+    $("#pub-count").textContent = `Showing ${PUBS.length} of ${PUBS.length} papers`;
     let html = "", last = null;
-    list.forEach(p => { if (p.y !== last) { html += `<h2 class="year-head">${p.y}</h2>`; last = p.y; } html += pubHTML(p); });
+    PUBS.forEach(p => { if (p.y !== last) { html += `<h2 class="year-head">${p.y}</h2>`; last = p.y; } html += pubHTML(p); });
     $("#pub-list").innerHTML = html || '<div class="empty">No papers match. Clear the filter or change the search.</div>';
   }
   function renderStatic() {
-    // Teaching: one card per course, with the years it was taught. The semester running today is highlighted.
-    const now = new Date(), m = now.getMonth() + 1;
-    const current = m >= 2 && m <= 7 ? `Spring Semester ${now.getFullYear()}` : `Fall Semester ${m === 1 ? now.getFullYear() - 1 : now.getFullYear()}`;
+    // Teaching dates stay stable in the generated page; the browser marks the current term.
     const courses = {};
     COURSES.forEach(([sem, name, id]) => { (courses[name] = courses[name] || []).push({ sem, id, y: sem.match(/\d{4}/)[0] }); });
     $("#course-grid").innerHTML = Object.entries(courses).map(([name, runs]) => {
       const term = runs[0].sem.split(" ")[0];
-      return `<li class="card"><span class="mono">${term} semester</span><h3>${name}</h3><div class="years">${runs.map(r => `<a href="https://vorlesungsverzeichnis.unibas.ch/en/course-directory?id=${r.id}" target="_blank" rel="noopener"${r.sem === current ? ' class="now" title="Running this semester"' : ""}>${r.y}${r.sem === current ? " · now" : ""} ↗</a>`).join("")}</div></li>`;
+      return `<li class="card"><span class="mono">${term} semester</span><h3>${name}</h3><div class="years">${runs.map(r => `<a href="https://vorlesungsverzeichnis.unibas.ch/en/course-directory?id=${r.id}" target="_blank" rel="noopener" data-semester="${r.sem}">${r.y} ↗</a>`).join("")}</div></li>`;
     }).join("");
     // Master's thesis projects: one card each, with the people proposing it
     const joinNames = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " & " + a[a.length - 1];
@@ -328,51 +322,9 @@
     })).join("");
   }
 
-  /* ---------- events ---------- */
-  document.addEventListener("click", e => {
-    const t = e.target.closest("button");
-    if (!t) return;
-    if (t.dataset.team) { state.team = t.dataset.team; renderTeam(); }
-    else if (t.dataset.news) { state.news = t.dataset.news; renderNews(); }
-    else if (t.dataset.year) { state.year = t.dataset.year; renderPubs(); }
-    else if ("clearTopic" in t.dataset) { setTopic(null); }
-  });
-  // Clicking a topic tag on the Publications page filters in place; elsewhere it opens publications/?topic=…
-  function setTopic(topics, label) {
-    state.topics = topics; state.topicLabel = label || "";
-    const qs = topics ? "?topic=" + encodeURIComponent(topics.join(",")) : "";
-    history.replaceState(null, "", location.pathname + qs);
-    renderPubs();
-  }
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[data-topic]");
-    if (!a || PAGE !== "publications") return;
-    e.preventDefault(); setTopic([a.dataset.topic], a.dataset.topic);
-    $("#pub-list").scrollIntoView({ block: "start" });
-  });
-  const PAGE = document.body.dataset.page || "home";   // set by tools/build.py on each generated page
-  // Opened straight from disk (file://), browsers show a folder listing for "team/" instead of its
-  // index.html, so add it. Online, the web server does this by itself.
-  const fileURL = u => location.protocol === "file:" && /\/$/.test(u.pathname) ? (u.pathname += "index.html", u) : u;
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[href]");
-    if (!a || location.protocol !== "file:" || a.target || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
-    const u = new URL(a.href);
-    if (u.protocol === "file:" && /\/$/.test(u.pathname)) { e.preventDefault(); location.href = fileURL(u).href; }
-  });
-  if ($("#pub-search")) $("#pub-search").addEventListener("input", e => { state.q = e.target.value; renderPubs(); });
-  $("#theme").onclick = () => {
-    const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("omls-theme", root.dataset.theme); } catch (_) {}
-  };
-  try { const s = localStorage.getItem("omls-theme"); if (s) document.documentElement.dataset.theme = s; } catch (_) {}
-
   /* ---------- profiles ---------- */
-  function renderMember(sl) {
-    const m = TEAM.find(x => slug(x.n) === sl), body = $("#member-body");
-    if (!m) { body.innerHTML = '<div class="empty">Person not found. <a href="team/">Back to the team</a></div>'; return; }
+  function renderMember(m) {
+    const body = $("#member-body");
     const i = TEAM.indexOf(m), av = AV[i % AV.length], first = m.n.split(" ")[0];
     const papers = PUBS.filter(p => p.a.replace(/\*/g, "").includes(m.n));
     const news = NEWS.filter(n => n.t.includes(m.n) || n.t.includes(first));
@@ -387,98 +339,53 @@
       ${news.length ? `<div class="section"><h2>In the news</h2><div class="timeline" style="margin-top:18px">${news.map(newsHTML).join("")}</div></div>` : ""}`;
   }
 
-  /* ---------- contact form and email buttons ---------- */
-  const MAIL = "aurelien.lucchi@unibas.ch";
-  const FORM_URL = ""; // paste a Google Form link here to add an "Open the form" button
-  const INQ = {
-    thesis: { label: "Master's thesis", tip: "Attach your short research interests, your transcript of records and your CV.", attach: "Attached: research interests, transcript of records, CV." },
-    phd: { label: "PhD position", tip: "Attach one PDF with: a motivation statement (max 150 words), your CV with publication list, scanned bachelor's and master's transcripts, contact information for peers who can recommend you, and your latest thesis or a publication.", attach: "Attached: one PDF with motivation statement, CV, transcripts, recommenders' contacts, thesis or publication." },
-    postdoc: { label: "Postdoc position", tip: "Attach one PDF with: a motivation statement (max 150 words), your CV with publication list, contact information for peers who can recommend you, and a publication.", attach: "Attached: one PDF with motivation statement, CV, recommenders' contacts, publication." },
-    collab: { label: "Research collaboration", tip: "Tell us what you work on and what you would like to do together.", attach: "" },
-    other: { label: "Other", tip: "", attach: "" }
-  };
-  function applyButtons() {
-    $$("[data-apply]").forEach(el => { el.innerHTML = `<a class="btn" href="mailto:${MAIL}">Send us an email</a><a class="btn ghost" href="contact/?type=${el.dataset.apply}">Use the contact form</a>${FORM_URL ? `<a class="btn ghost" href="${FORM_URL}" target="_blank" rel="noopener">Open the form ↗</a>` : ""}`; });
-  }
-  function inqText() {
-    const t = INQ[$("#i-type").value] || INQ.other, name = $("#i-name").value.trim(), mail = $("#i-mail").value.trim(), aff = $("#i-aff").value.trim(), msg = $("#i-msg").value.trim();
-    const subject = `[OMLS] ${t.label}${name ? " - " + name : ""}`;
-    const body = `Dear Professor Lucchi,\n\n${msg || "(your message)"}\n\n${t.attach ? t.attach + "\n\n" : ""}Best regards,\n${[name, aff, mail].filter(Boolean).join("\n")}`;
-    return { subject, body };
-  }
-  function updInq() {
-    const t = INQ[$("#i-type").value] || INQ.other, x = inqText();
-    $("#i-tip").textContent = t.tip;
-    $("#i-open").href = `mailto:${MAIL}?subject=${encodeURIComponent(x.subject)}&body=${encodeURIComponent(x.body)}`;
-  }
-  function initInquiry() {
-    const sel = $("#i-type");
-    if (!sel.options.length) sel.innerHTML = Object.entries(INQ).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join("");
-    const type = new URLSearchParams(location.search).get("type");   // e.g. contact/?type=phd from the Openings page
-    if (type && INQ[type]) sel.value = type;
-    updInq(); updFiles();
-  }
-  const b64 = buf => { let s = "", u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s).replace(/.{76}/g, "$&\r\n"); };
-  function files() { return Array.from($("#i-files").files || []); }
-  function updFiles() {
-    const f = files(), tot = f.reduce((a, x) => a + x.size, 0);
-    $("#i-flist").textContent = f.length ? `${f.length} file(s), ${(tot / 1048576).toFixed(1)} MB${tot > 20971520 ? " (too large for most email, keep under 20 MB)" : ""}` : "Optional. Attach files here, then use “Send with attachments”.";
-    $("#i-send").hidden = !f.length; $("#i-open").hidden = false;
-    $("#i-send").textContent = f.length ? "Send with attachments" : "";
-  }
-  if ($("#inquiry")) {
-    $("#i-files").addEventListener("change", updFiles);
-    $("#i-send").onclick = async () => {
-      const f = files(), x = inqText(), st = $("#i-status");
-      try {
-        if (navigator.canShare && navigator.canShare({ files: f })) {
-          await navigator.share({ files: f, title: x.subject, text: `To: ${MAIL}\n\n${x.body}` });
-          st.textContent = "Choose your email app in the share sheet. Add " + MAIL + " as recipient if it is not filled in."; return;
-        }
-      } catch (e) { if (e.name === "AbortError") return; }
-      const bd = "omls" + Date.now(), parts = [];
-      for (const file of f) parts.push(`--${bd}\r\nContent-Type: ${file.type || "application/octet-stream"}; name="${file.name.replace(/"/g, "")}"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename="${file.name.replace(/"/g, "")}"\r\n\r\n${b64(await file.arrayBuffer())}\r\n`);
-      const eml = `X-Unsent: 1\r\nTo: ${MAIL}\r\nSubject: ${x.subject.replace(/[^\x20-\x7e]/g, "")}\r\nMIME-Version: 1.0\r\nContent-Type: multipart/mixed; boundary="${bd}"\r\n\r\n--${bd}\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Transfer-Encoding: base64\r\n\r\n${b64(new TextEncoder().encode(x.body).buffer)}\r\n${parts.join("")}--${bd}--\r\n`;
-      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([eml], { type: "message/rfc822" })); a.download = "message-to-omls.eml"; a.click();
-      st.textContent = "Downloaded message-to-omls.eml. Open it: your email app shows a draft with the attachments. Then press Send.";
-    };
-    $("#inquiry").addEventListener("input", updInq);
-    $("#inquiry").addEventListener("change", updInq);
-    $("#inquiry").addEventListener("submit", e => e.preventDefault());
-    $("#i-copy").onclick = async () => {
-      const x = inqText(), st = $("#i-status");
-      try { await navigator.clipboard.writeText(`To: ${MAIL}\nSubject: ${x.subject}\n\n${x.body}`); st.textContent = "Message copied. Paste it into an email."; } catch (_) { st.textContent = "Copy failed. Use “Send us an email” instead."; }
-    };
-  }
+  // Application links are content; the contact-page script handles the form itself.
+  $$("[data-apply]").forEach(el => {
+    el.innerHTML = `<a class="btn" href="mailto:aurelien.lucchi@unibas.ch">Send us an email</a><a class="btn ghost" href="contact/?type=${el.dataset.apply}">Use the contact form</a>`;
+  });
 
-  /* ---------- page setup ---------- */
-  // Each page is its own HTML file (team/, publications/, team/<name>/ …). Old #links from the previous
-  // one-page version are sent to the matching page.
-  const OLD = { home: "./", team: "team/", news: "news/", publications: "publications/", teaching: "teaching/", students: "teaching/#theses", openings: "openings/", contact: "contact/" };
-  const oldHash = location.hash.slice(1);
-  if (oldHash.startsWith("member-") || (OLD[oldHash] && PAGE === "home")) {
-    location.replace(fileURL(new URL(oldHash.startsWith("member-") ? `team/${oldHash.slice(7)}/` : OLD[oldHash], document.baseURI)).href);
+  renderHome(); renderTeam(); renderNews(); renderPubs(); renderStatic();
+  if (PUBS.some(p => p.tags.some(t => !TOPICS.includes(t)))) throw new Error("Unknown publication topic");
+  if (new Set(PUBS.map(paperId)).size !== PUBS.length) throw new Error("Duplicate publication anchor");
+  // Derive plain Markdown from the same sections as HTML. Omit interactive controls.
+  function asMarkdown(section) {
+    const copy = section.cloneNode(true);
+    for (const el of copy.querySelectorAll("button, .tools, .thumb, .hero-legend, .avatar, .rnum, .new, .count, noscript, iframe, .tphoto, .pby .rpeople, #project-grid .more, .tfoot .links-row a:first-child, #member-body > p:first-child")) el.remove();
+    if (copy.id === "page-member") copy.prepend(copy.querySelector("h1"));
+    for (const badge of copy.querySelectorAll(".travel b, .tag, .oral")) badge.replaceWith(" " + badge.textContent + " ");
+    const form = copy.querySelector("#inquiry");
+    if (form) form.replaceWith(form.querySelector("#i-open"));
+    for (const tag of copy.querySelectorAll(".ptags")) tag.replaceWith(" · " + [...tag.children].map(t => t.textContent).join(", "));
+    for (const a of copy.querySelectorAll("a")) {
+      const href = a.getAttribute("href"), label = a.textContent.replace(/[↗→]$/, "").trim() || a.title;
+      const url = /^[a-z]+:/i.test(href) ? href : "@SITE@/" + href.replace(/^\.\//, "");
+      a.replaceWith(a.closest(".authors") ? label : " [" + label + "](" + url + ") ");
+    }
+    for (const node of copy.querySelectorAll("h1,h2,h3")) node.prepend("\n" + "#".repeat(+node.tagName[1]) + " ");
+    for (const item of copy.querySelectorAll("li:not(.card,.rrow)")) item.prepend("- ");
+    for (const block of copy.querySelectorAll("h1,h2,h3,p,div,li,article,section,br,.mono")) block.after("\n");
+    return copy.textContent.split("\n").map(s => s.trim().replace(/[ \t]+/g, " ")).filter(Boolean).join("\n\n");
   }
-  const params = new URLSearchParams(location.search);
-  if (PAGE === "publications") {
-    const topic = params.get("topic");
-    if (topic) { state.topics = topic.split(","); state.topicLabel = state.topics.join(", "); }
+  const markdown = {};
+  const sections = {};
+  for (const section of $$("main > section.page")) {
+    if (section.id === "page-member") continue;
+    section.removeAttribute("hidden");
+    sections[section.id.slice(5)] = section.outerHTML;
+    markdown[section.id.slice(5)] = asMarkdown(section);
   }
-  applyButtons();
-  ({ home: renderHome, team: renderTeam, news: renderNews, publications: renderPubs, teaching: renderStatic }[PAGE] || (() => {}))();
-  if (PAGE === "member") renderMember(document.body.dataset.member);
-  if (PAGE === "contact") initInquiry();
-  // Menu button on narrow screens: opens the links in a panel below the header
-  const menuBtn = $("#menu"), nav = $("#nav");
-  const setMenu = open => { nav.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); };
-  menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
-  document.addEventListener("click", e => { if (!e.target.closest("#menu") && (!e.target.closest("#nav") || e.target.closest("#nav a"))) setMenu(false); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
-  window.addEventListener("pageshow", () => setMenu(false));   // closed again after the browser's Back button
-
-  const navPage = PAGE === "member" ? "team" : PAGE;
-  $$("#nav a").forEach(a => a.dataset.p === navPage ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-
-  // Read by tools/build.py to write page titles, structured data, sitemap.xml and llms.txt
-  window.OMLS_DATA = { PUBS, NEWS, TOPICS, RESEARCH, COURSES, PROJECTS, ROLE, TEAM: TEAM.map(m => ({ ...m, slug: slug(m.n) })) };
+  const members = {};
+  for (const member of TEAM) {
+    renderMember(member);
+    const section = $("#page-member");
+    section.removeAttribute("hidden");
+    members[slug(member.n)] = section.outerHTML;
+    markdown[memberURL(member)] = asMarkdown(section);
+  }
+  const data = { PUBS: PUBS.map(p => ({ ...p, id: paperId(p) })), RESEARCH, COURSES, ROLE, TEAM: TEAM.map(m => ({ ...m, slug: slug(m.n) })) };
+  const output = document.createElement("script");
+  output.id = "build-output";
+  output.type = "application/json";
+  output.textContent = JSON.stringify({ data, sections, members, markdown }).replace(/</g, "\\u003c");
+  document.body.append(output);
 })();
