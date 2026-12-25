@@ -53,7 +53,7 @@
     // Illustrative 1×2 matrix Muon: exact polar factor of Nesterov momentum.
     // The real optimizer orthogonalizes weight matrices, usually with Newton–Schulz.
     // https://github.com/KellerJordan/Muon/blob/f98f1cacc0263b04290753e32be8d498c1efc806/muon.py
-    { name: "Muon (1×2)", color: "--o-muon", init: () => ({ mx: 0, my: 0 }),
+    { name: "Muon", color: "--o-muon", init: () => ({ mx: 0, my: 0 }),
       step(s, x, y) {
         const [gx, gy] = sgrad(x, y), beta = 0.95;
         s.mx = beta * s.mx + (1 - beta) * gx; s.my = beta * s.my + (1 - beta) * gy;
