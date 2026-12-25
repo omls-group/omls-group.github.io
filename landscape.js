@@ -1,5 +1,5 @@
 /* Home page banner: an animated loss landscape spanning the page width.
-   Four illustrative optimizers (SGD, momentum, Adam, Muon) descend the same non-convex surface
+   Three illustrative optimizers (SGD, SGD with momentum, Adam) descend the same non-convex surface
    from a shared starting point, then the run fades and restarts from a new one.
    Clicking (or tapping) the map starts a run from that point.
    Respects prefers-reduced-motion (draws the finished paths without animating). */
@@ -34,7 +34,7 @@
   const clampX = x => Math.max(X0, Math.min(X1, x)), clampY = y => Math.max(Y0, Math.min(Y1, y));
 
   /* ---------- optimizers ----------
-     All four see the same kind of stochastic gradient: the true gradient plus Gaussian noise. */
+     All three see the same kind of stochastic gradient: the true gradient plus Gaussian noise. */
   const NOISE = 0.32;
   const sgrad = (x, y) => { const [gx, gy] = grad(x, y); return [gx + NOISE * gauss(), gy + NOISE * gauss()]; };
   const OPTS = [
@@ -49,17 +49,6 @@
         s.vx = b2 * s.vx + (1 - b2) * gx * gx; s.vy = b2 * s.vy + (1 - b2) * gy * gy;
         const c1 = 1 - b1 ** s.t, c2 = 1 - b2 ** s.t;
         return [x - lr * (s.mx / c1) / (Math.sqrt(s.vx / c2) + 1e-8), y - lr * (s.my / c1) / (Math.sqrt(s.vy / c2) + 1e-8)];
-      } },
-    // Illustrative 1×2 matrix Muon: exact polar factor of Nesterov momentum.
-    // The real optimizer orthogonalizes weight matrices, usually with Newton–Schulz.
-    // https://github.com/KellerJordan/Muon/blob/f98f1cacc0263b04290753e32be8d498c1efc806/muon.py
-    { name: "Muon", color: "--o-muon", init: () => ({ mx: 0, my: 0 }),
-      step(s, x, y) {
-        const [gx, gy] = sgrad(x, y), beta = 0.95;
-        s.mx = beta * s.mx + (1 - beta) * gx; s.my = beta * s.my + (1 - beta) * gy;
-        const ux = (1 - beta) * gx + beta * s.mx, uy = (1 - beta) * gy + beta * s.my;
-        const norm = Math.hypot(ux, uy);
-        return norm > 1e-12 ? [x - 0.07 * ux / norm, y - 0.07 * uy / norm] : [x, y];
       } }
   ];
   const STEPS = 170, STEPS_PER_SEC = 40, HOLD = 1.6, FADE = 0.7;
@@ -90,7 +79,7 @@
     phase = "run"; phaseT = 0; acc = 0;
   }
   function advance() {
-    // A shared cosine learning-rate schedule lets all four paths settle.
+    // A shared cosine learning-rate schedule lets all three paths settle.
     const rate = 0.5 + 0.5 * Math.cos(Math.PI * (runs[0].pts.length - 1) / STEPS);
     runs.forEach(r => {
       const [x, y] = r.pts[r.pts.length - 1], [nx, ny] = r.o.step(r.s, x, y);
