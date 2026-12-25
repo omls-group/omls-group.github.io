@@ -1,11 +1,10 @@
 """Check the generated site offline with Python's standard library."""
 import json
-import pathlib
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from urllib.parse import unquote, urljoin, urlsplit
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+from build import GOOGLE_SITE_VERIFICATION, PLAUSIBLE_ENDPOINT, ROOT, SITE
 
 
 class Page(HTMLParser):
@@ -13,10 +12,15 @@ class Page(HTMLParser):
         super().__init__()
         self.base = url
         self.ids, self.links = set(), []
+        self.verification = []
+        self.endpoint = self.connect = None
         self.h1 = 0
         self.canonical = self.ld = self.structured = self.markdown = None
         self.feed(file.read_text(encoding="utf-8"))
         self.close()
+        assert self.verification == (list(GOOGLE_SITE_VERIFICATION) if url == SITE else []), file
+        assert self.endpoint == PLAUSIBLE_ENDPOINT and self.connect == (
+            [f"connect-src {PLAUSIBLE_ENDPOINT}"] if PLAUSIBLE_ENDPOINT else []), file
         assert self.h1 == 1 and self.canonical == self.structured["url"] == url, file
         assert self.markdown == url + "index.md", file
         md = file.with_suffix(".md").read_text(encoding="utf-8")
@@ -24,6 +28,12 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "body":
+            self.endpoint = a.get("data-plausible", "")
+        if tag == "meta" and a.get("name") == "google-site-verification":
+            self.verification.append(a["content"])
+        if tag == "meta" and a.get("http-equiv") == "Content-Security-Policy":
+            self.connect = [d.strip() for d in a["content"].split(";") if d.strip().startswith("connect-src")]
         if "id" in a:
             assert a["id"] not in self.ids, (self.base, a["id"])
             self.ids.add(a["id"])
@@ -58,7 +68,8 @@ class Page(HTMLParser):
 
 def main():
     urls = [n.text for n in ET.parse(ROOT / "sitemap.xml").iterfind(".//{*}loc")]
-    root = min(urls, key=len)
+    root = SITE
+    assert f"Sitemap: {root}sitemap.xml" in (ROOT / "robots.txt").read_text().splitlines()
     pages = {p.relative_to(ROOT).as_posix().removesuffix("index.html"): p for p in ROOT.rglob("index.html")}
     assert len(urls) == len(pages) and set(urls) == {root + path for path in pages}
     parsed = {path: Page(file, root + path) for path, file in pages.items()}

@@ -40,9 +40,9 @@ Publications
 
 ### Two NeurIPS 2026 papers accepted
 
-- Beyond a Single Explanation of the Adam-SGD Gap (Zhang, [Islamov](https://omls-group.github.io/team/rustem-islamov/) , [Monzio Compagnoni](https://omls-group.github.io/team/enea-monzio-compagnoni/) , Pang, [Lucchi](https://omls-group.github.io/team/aurelien-lucchi/) , Orvieto)
+- Beyond a Single Explanation of the Adam-SGD Gap (Zhang, [Islamov](https://omls.unibas.ch/team/rustem-islamov/) , [Monzio Compagnoni](https://omls.unibas.ch/team/enea-monzio-compagnoni/) , Pang, [Lucchi](https://omls.unibas.ch/team/aurelien-lucchi/) , Orvieto)
 
-- What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity (Patel, [Islamov](https://omls-group.github.io/team/rustem-islamov/) , Stich, [Lucchi](https://omls-group.github.io/team/aurelien-lucchi/) , Wang)
+- What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity (Patel, [Islamov](https://omls.unibas.ch/team/rustem-islamov/) , Stich, [Lucchi](https://omls.unibas.ch/team/aurelien-lucchi/) , Wang)
 
 People
 
@@ -212,4 +212,4 @@ Events
 
 [Symposium](https://cemse.kaust.edu.sa/ai/aii-symp-2024)
 
-[Source](https://omls-group.github.io/news/)
+[Source](https://omls.unibas.ch/news/)

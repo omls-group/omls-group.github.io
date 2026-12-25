@@ -34,6 +34,6 @@ Send us a single PDF with:
 
 - Your latest thesis or one of your publications, if you have one
 
-[Send us an email](mailto:aurelien.lucchi@unibas.ch) [Use the contact form](https://omls-group.github.io/contact/?type=phd)
+[Send us an email](mailto:aurelien.lucchi@unibas.ch) [Use the contact form](https://omls.unibas.ch/contact/?type=phd)
 
-[Source](https://omls-group.github.io/openings/)
+[Source](https://omls.unibas.ch/openings/)

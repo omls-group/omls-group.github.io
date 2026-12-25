@@ -24,7 +24,7 @@ Enea Monzio Compagnoni completed a PhD in Computer Science, summa cum laude, in 
 
 NeurIPS 2026 · Adaptive methods, Training dynamics
 
-### [Beyond a Single Explanation of the Adam-SGD Gap](https://omls-group.github.io/publications/#paper-2606-14259)
+### [Beyond a Single Explanation of the Adam-SGD Gap](https://omls.unibas.ch/publications/#paper-2606-14259)
 
 Chenxiang Zhang*, Rustem Islamov*, Enea Monzio Compagnoni, Jun Pang, Aurelien Lucchi, Antonio Orvieto
 
@@ -32,7 +32,7 @@ Chenxiang Zhang*, Rustem Islamov*, Enea Monzio Compagnoni, Jun Pang, Aurelien Lu
 
 ICML 2026 · SDEs, Adaptive methods, Compression
 
-### [On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach](https://omls-group.github.io/publications/#paper-2506-00181)
+### [On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach](https://omls.unibas.ch/publications/#paper-2506-00181)
 
 Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Eduard Gorbunov, Aurelien Lucchi, Antonio Orvieto
 
@@ -40,7 +40,7 @@ Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Eduard Gorbunov, A
 
 ICLR 2026 · SDEs, Adaptive methods, Privacy
 
-### [Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective](https://omls-group.github.io/publications/#paper-2603-03226)
+### [Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective](https://omls.unibas.ch/publications/#paper-2603-03226)
 
 Enea Monzio Compagnoni, Alessandro Stanghellini, Rustem Islamov, Aurelien Lucchi, Anastasia Koloskova
 
@@ -48,13 +48,13 @@ Enea Monzio Compagnoni, Alessandro Stanghellini, Rustem Islamov, Aurelien Lucchi
 
 ICML 2025 HiLD Workshop · SDEs, Adaptive methods, Compression
 
-### [On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach](https://omls-group.github.io/publications/#paper-on-the-interaction-of-noise-compression-role-and-adaptivity-under-l-l-smoothness-an-sde-based-approach)
+### [On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach](https://omls.unibas.ch/publications/#paper-on-the-interaction-of-noise-compression-role-and-adaptivity-under-l-l-smoothness-an-sde-based-approach)
 
 Enea Monzio Compagnoni, Rustem Islamov, Antonio Orvieto, Eduard Gorbunov
 
 AISTATS 2025 Oral · SDEs, Compression, Distributed optimization
 
-### [Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs](https://omls-group.github.io/publications/#paper-2502-17009)
+### [Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs](https://omls.unibas.ch/publications/#paper-2502-17009)
 
 Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Aurelien Lucchi
 
@@ -62,7 +62,7 @@ Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Aurelien Lucchi
 
 ICLR 2025 · SDEs, Adaptive methods
 
-### [Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise](https://omls-group.github.io/publications/#paper-2411-15958)
+### [Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise](https://omls.unibas.ch/publications/#paper-2411-15958)
 
 Enea Monzio Compagnoni, Tianlin Liu, Rustem Islamov, Frank Norbert Proske, Antonio Orvieto, Aurelien Lucchi
 
@@ -70,7 +70,7 @@ Enea Monzio Compagnoni, Tianlin Liu, Rustem Islamov, Frank Norbert Proske, Anton
 
 AISTATS 2024 · SDEs
 
-### [SDEs for Minimax Optimization](https://omls-group.github.io/publications/#paper-2402-12508)
+### [SDEs for Minimax Optimization](https://omls.unibas.ch/publications/#paper-2402-12508)
 
 Enea Monzio Compagnoni, Antonio Orvieto, Hans Kersting, Frank Proske, Aurelien Lucchi
 
@@ -78,7 +78,7 @@ Enea Monzio Compagnoni, Antonio Orvieto, Hans Kersting, Frank Proske, Aurelien L
 
 ICML 2023 · SDEs, Loss landscapes
 
-### [An SDE for Modeling SAM: Theory and Insights](https://omls-group.github.io/publications/#paper-2301-08203)
+### [An SDE for Modeling SAM: Theory and Insights](https://omls.unibas.ch/publications/#paper-2301-08203)
 
 Enea Monzio Compagnoni, Luca Biggio, Antonio Orvieto, Frank Norbert Proske, Hans Kersting, Aurelien Lucchi
 
@@ -102,4 +102,4 @@ Events
 
 [AISTATS](https://aistats.org/aistats2024/)
 
-[Source](https://omls-group.github.io/team/enea-monzio-compagnoni/)
+[Source](https://omls.unibas.ch/team/enea-monzio-compagnoni/)

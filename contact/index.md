@@ -26,4 +26,4 @@ Getting here
 
 [Public transport timetable](https://www.efa-bw.de/bvb3/XSLT_TRIP_REQUEST2)
 
-[Source](https://omls-group.github.io/contact/)
+[Source](https://omls.unibas.ch/contact/)

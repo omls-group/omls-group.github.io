@@ -2,32 +2,32 @@
 
 > The Optimization for Machine Learning Systems group is led by Aurelien Lucchi in the Department of Mathematics and Computer Science.
 
-[Website](https://omls-group.github.io/) · [Sitemap](https://omls-group.github.io/sitemap.xml)
+[Website](https://omls.unibas.ch/) · [Sitemap](https://omls.unibas.ch/sitemap.xml)
 
 ## Group and research
 
-- [OMLS Group](https://omls-group.github.io/index.md) — Aurelien Lucchi’s group at the University of Basel studies optimization for deep learning, distributed training, LLM post-training and quantum machine learning.
-- [Team](https://omls-group.github.io/team/index.md) — Members of the OMLS group at the University of Basel: Aurelien Lucchi, postdocs, PhD students and alumni.
-- [News](https://omls-group.github.io/news/index.md) — News from the OMLS group at the University of Basel: accepted papers, new members and events.
-- [Publications](https://omls-group.github.io/publications/index.md) — Browse OMLS papers on optimization, deep learning theory, LLMs and quantum machine learning by topic, author, venue or year.
-- [Teaching and Master's theses](https://omls-group.github.io/teaching/index.md) — OMLS courses in deep learning, continuous optimization and data science at the University of Basel, plus open Master’s thesis projects.
-- [PhD and postdoc positions](https://omls-group.github.io/openings/index.md) — Open PhD and postdoc positions in optimization and deep learning theory in the OMLS group at the University of Basel, and how to apply.
-- [Contact](https://omls-group.github.io/contact/index.md) — Contact the OMLS group, Department of Mathematics and Computer Science, University of Basel, Spiegelgasse 1, 4051 Basel.
+- [OMLS Group](https://omls.unibas.ch/index.md) — Aurelien Lucchi’s group at the University of Basel studies optimization for deep learning, distributed training, LLM post-training and quantum machine learning.
+- [Team](https://omls.unibas.ch/team/index.md) — Members of the OMLS group at the University of Basel: Aurelien Lucchi, postdocs, PhD students and alumni.
+- [News](https://omls.unibas.ch/news/index.md) — News from the OMLS group at the University of Basel: accepted papers, new members and events.
+- [Publications](https://omls.unibas.ch/publications/index.md) — Browse OMLS papers on optimization, deep learning theory, LLMs and quantum machine learning by topic, author, venue or year.
+- [Teaching and Master's theses](https://omls.unibas.ch/teaching/index.md) — OMLS courses in deep learning, continuous optimization and data science at the University of Basel, plus open Master’s thesis projects.
+- [PhD and postdoc positions](https://omls.unibas.ch/openings/index.md) — Open PhD and postdoc positions in optimization and deep learning theory in the OMLS group at the University of Basel, and how to apply.
+- [Contact](https://omls.unibas.ch/contact/index.md) — Contact the OMLS group, Department of Mathematics and Computer Science, University of Basel, Spiegelgasse 1, 4051 Basel.
 
 ## People
 
-- [Aurelien Lucchi](https://omls-group.github.io/team/aurelien-lucchi/index.md) — Associate Professor
-- [Francesco Scala](https://omls-group.github.io/team/francesco-scala/index.md) — Research Postdoctoral Fellow
-- [Foivos Alimisis](https://omls-group.github.io/team/foivos-alimisis/index.md) — Research Postdoctoral Fellow
-- [Navish Kumar](https://omls-group.github.io/team/navish-kumar/index.md) — PhD student
-- [Jim Zhao](https://omls-group.github.io/team/jim-zhao/index.md) — PhD student
-- [Rustem Islamov](https://omls-group.github.io/team/rustem-islamov/index.md) — PhD student
-- [Sabri Meyer](https://omls-group.github.io/team/sabri-meyer/index.md) — PhD student
-- [Nadezhda Ilieva](https://omls-group.github.io/team/nadezhda-ilieva/index.md) — PhD student
-- [Vrund Shah](https://omls-group.github.io/team/vrund-shah/index.md) — PhD student
-- [Timur Kharisov](https://omls-group.github.io/team/timur-kharisov/index.md) — PhD student
-- [Robin Faro](https://omls-group.github.io/team/robin-faro/index.md) — PhD student
-- [Antonio Lopardo](https://omls-group.github.io/team/antonio-lopardo/index.md) — PhD student
-- [Jan Schmelzer](https://omls-group.github.io/team/jan-schmelzer/index.md) — PhD student
-- [Tin Sum Cheng](https://omls-group.github.io/team/tin-sum-cheng/index.md) — PhD 2026 · Now postdoc at University of Basel
-- [Enea Monzio Compagnoni](https://omls-group.github.io/team/enea-monzio-compagnoni/index.md) — PhD 2026 · Now Research Intern at Google
+- [Aurelien Lucchi](https://omls.unibas.ch/team/aurelien-lucchi/index.md) — Associate Professor
+- [Francesco Scala](https://omls.unibas.ch/team/francesco-scala/index.md) — Research Postdoctoral Fellow
+- [Foivos Alimisis](https://omls.unibas.ch/team/foivos-alimisis/index.md) — Research Postdoctoral Fellow
+- [Navish Kumar](https://omls.unibas.ch/team/navish-kumar/index.md) — PhD student
+- [Jim Zhao](https://omls.unibas.ch/team/jim-zhao/index.md) — PhD student
+- [Rustem Islamov](https://omls.unibas.ch/team/rustem-islamov/index.md) — PhD student
+- [Sabri Meyer](https://omls.unibas.ch/team/sabri-meyer/index.md) — PhD student
+- [Nadezhda Ilieva](https://omls.unibas.ch/team/nadezhda-ilieva/index.md) — PhD student
+- [Vrund Shah](https://omls.unibas.ch/team/vrund-shah/index.md) — PhD student
+- [Timur Kharisov](https://omls.unibas.ch/team/timur-kharisov/index.md) — PhD student
+- [Robin Faro](https://omls.unibas.ch/team/robin-faro/index.md) — PhD student
+- [Antonio Lopardo](https://omls.unibas.ch/team/antonio-lopardo/index.md) — PhD student
+- [Jan Schmelzer](https://omls.unibas.ch/team/jan-schmelzer/index.md) — PhD student
+- [Tin Sum Cheng](https://omls.unibas.ch/team/tin-sum-cheng/index.md) — PhD 2026 · Now postdoc at University of Basel
+- [Enea Monzio Compagnoni](https://omls.unibas.ch/team/enea-monzio-compagnoni/index.md) — PhD 2026 · Now Research Intern at Google

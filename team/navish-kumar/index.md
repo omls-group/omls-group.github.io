@@ -24,4 +24,4 @@ Navish Kumar studies how learning systems change and builds tools that make that
 
 No publications listed yet.
 
-[Source](https://omls-group.github.io/team/navish-kumar/)
+[Source](https://omls.unibas.ch/team/navish-kumar/)

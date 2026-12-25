@@ -35,6 +35,31 @@
   const hash = location.hash.slice(1);
   if (/^member-[a-z0-9-]+$/.test(hash) || (Object.hasOwn(old, hash) && page === 'home')) {
     location.replace(fileURL(new URL(hash.startsWith('member-') ? `team/${hash.slice(7)}/` : old[hash], document.baseURI)).href);
+    return;
+  }
+
+  // Use only published page URLs and fixed event names. Contact links can contain email drafts.
+  const endpoint = document.body.dataset.plausible;
+  if (endpoint && !navigator.webdriver && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1') {
+    const start = () => {
+      const url = new URL($('link[rel="canonical"]').href);
+      if (location.origin !== url.origin || url.protocol !== 'https:') return;
+      const failed = () => console.debug('Plausible event could not be delivered.');
+      const send = (name, referrer) => fetch(endpoint, {
+        method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error', keepalive: true,
+        body: JSON.stringify({ name, domain: url.hostname, url: url.href, referrer })
+      }).then(response => { if (!response.ok) failed(); }, failed);
+      const origin = /^https?:\/\//.test(document.referrer) ? new URL(document.referrer).origin : undefined;
+      send('pageview', origin === url.origin ? undefined : origin);
+      document.addEventListener('click', e => {
+        const link = e.target.closest('article.pub a[href]');
+        if (link?.protocol !== 'https:') return;
+        if (link.hostname === 'github.com') send('Code click');
+        if (link.hostname === 'arxiv.org' || link.hostname === 'openreview.net') send('Paper click');
+      });
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', start, { once: true });
+    else start();
   }
   const pressed = (selector, value, key) => $$(selector).forEach(b => b.setAttribute('aria-pressed', String(b.dataset[key] === value)));
   const headings = (container, selector, item) => {

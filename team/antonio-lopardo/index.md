@@ -24,7 +24,7 @@ Antonio Lopardo is a PhD student at the University of Basel, jointly supervised 
 
 Technical report · LLMs
 
-### [Bench the Weights: Can AI Agents Debug Neural Networks?](https://omls-group.github.io/publications/#paper-2611-37936)
+### [Bench the Weights: Can AI Agents Debug Neural Networks?](https://omls.unibas.ch/publications/#paper-2611-37936)
 
 Robin Faro*, Antonio Lopardo*, Andrea Miele*, Aurelien Lucchi, Ilija Bogunovic
 
@@ -38,4 +38,4 @@ People
 
 Jointly supervised by Prof. Bogunovic.
 
-[Source](https://omls-group.github.io/team/antonio-lopardo/)
+[Source](https://omls.unibas.ch/team/antonio-lopardo/)
