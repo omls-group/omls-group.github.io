@@ -1,0 +1,46 @@
+Basel terrain and map credits
+=============================
+
+swissALTIRegio, June 2026, LV95 / LN02. © swisstopo and contributors.
+https://www.swisstopo.admin.ch/en/height-model-swissaltiregio
+
+The height grid keeps every 10 m source sample across Basel. Outside the
+city's bounding box the spacing grows to 30 m along the outlying axes.
+Heights between samples are interpolated. Elevations are model estimates.
+The optimizers use this grid directly. For the backdrop only, heights are
+smoothed with a 250 m Gaussian filter and contours are drawn every 25 m.
+
+The municipality outline and Rhine centreline are simplified for display.
+Municipality of Basel, swissBOUNDARIES3D, BFS 2701, © swisstopo.
+Spiegelgasse 1, official building address EGAID 101008163, © swisstopo.
+Rhine trace derived from DHM25, © swisstopo.
+https://www.swisstopo.admin.ch/en/height-model-dhm25
+
+swissALTIRegio source credits (2025 onwards)
+-------------------------------------------
+
+Bundesamt für Landestopografie swisstopo
+
+Tarquini S., I. Isola, M. Favalli, A. Battistini, G. Dotta (2023).
+TINITALY, a digital elevation model of Italy with a 10 meters cell size
+(Version 1.1). Istituto Nazionale di Geofisica e Vulcanologia (INGV).
+https://doi.org/10.13127/tinitaly/1.1
+
+DGM Österreich, geoland.at
+DGM1, Bayerische Vermessungsverwaltung – www.geodaten.bayern.de
+DGM1, Baden-Württemberg, LGL, www.lgl-bw.de, dl-de/by-2-0
+https://www.govdata.de/dl-de/by-2-0
+
+RGEAlti, Institut National de l’information géographique et forestière.
+Données originales téléchargées sur https://geoservices.ign.fr/rgealti#telechargement5m,
+mise à jour du juillet 2023.
+
+Source tiles
+------------
+
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2595-1254/swissaltiregio_2595-1254_2056_5728.xyz.zip
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2595-1264/swissaltiregio_2595-1264_2056_5728.xyz.zip
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2605-1254/swissaltiregio_2605-1254_2056_5728.xyz.zip
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2605-1264/swissaltiregio_2605-1264_2056_5728.xyz.zip
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2615-1254/swissaltiregio_2615-1254_2056_5728.xyz.zip
+https://data.geo.admin.ch/ch.swisstopo.swissaltiregio/swissaltiregio_2615-1264/swissaltiregio_2615-1264_2056_5728.xyz.zip

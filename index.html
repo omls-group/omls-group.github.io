@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://omls-group.github.io/#page","url":"https://omls-group.github.io/","name":"OMLS Group · Optimization for Machine Learning Systems, University of Basel","inLanguage":"en","isPartOf":{"@id":"https://omls-group.github.io/#website","@type":"WebSite","url":"https://omls-group.github.io/","name":"OMLS Group","publisher":{"@id":"https://omls-group.github.io/#group","@type":"ResearchOrganization","name":"OMLS Group","url":"https://omls-group.github.io/","alternateName":"Optimization for Machine Learning Systems group","logo":"https://omls-group.github.io/unibas-logo.svg","parentOrganization":{"@type":"CollegeOrUniversity","name":"University of Basel","url":"https://www.unibas.ch/"},"address":{"@type":"PostalAddress","streetAddress":"Spiegelgasse 1","postalCode":"4051","addressLocality":"Basel","addressCountry":"CH"},"knowsAbout":["How optimizers behave","Theory of deep learning","Distributed and private training","Post-training and reasoning","Diffusion and state space models","Quantum machine learning"]}},"mainEntity":{"@id":"https://omls-group.github.io/#group"}}</script>
 <script>try{const t=localStorage.getItem("omls-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script>
-<link rel="stylesheet" href="styles.css?v=f241a68ff6">
+<link rel="stylesheet" href="styles.css?v=e8c9c8229c">
 </head>
 <body data-page="home">
 <a class="skip" href="./#main">Skip to content</a>
@@ -52,7 +52,8 @@
 <main id="main">
 <section class="page" id="page-home">
   <div class="hero-banner">
-    <canvas id="landscape" role="img" aria-label="Illustration of SGD, SGD with momentum and Adam on a non-convex loss landscape"></canvas>
+    <img id="basel-heights" src="basel-2026.png" alt="" hidden="" decoding="async">
+    <canvas id="landscape" role="img" aria-label="SGD, SGD with momentum and Adam descend the terrain around Basel. The red dot marks OMLS, Spiegelgasse 1. Choose a point to restart."></canvas>
     <div class="wrap hero">
       <div class="hero-text">
         <h1>Optimization for <em>Machine Learning Systems</em> group</h1>
@@ -61,8 +62,9 @@
       </div>
     </div>
     <div class="hero-legend">
+      <a class="map-source" href="terrain.txt" target="_blank" rel="noopener" aria-label="Terrain data and credits">© swisstopo et al.</a>
       <span class="legend"><i style="--c:var(--o-sgd)"></i>SGD <i style="--c:var(--o-mom)"></i>SGD + momentum <i style="--c:var(--o-adam)"></i>Adam</span>
-      <button type="button" id="motion-toggle" aria-controls="landscape">Pause</button>
+      <button type="button" id="motion-toggle" hidden="" aria-controls="landscape">Pause</button>
     </div>
   </div>
 
@@ -91,6 +93,6 @@
 
 <footer><div class="wrap"><span>OMLS Group · Optimization for Machine Learning Systems · University of Basel</span></div></footer>
 <script src="site.js?v=2ff81ec174"></script>
-<script src="landscape.js?v=de1729beff"></script>
+<script src="landscape.js?v=0d0e32c214"></script>
 </body>
 </html>

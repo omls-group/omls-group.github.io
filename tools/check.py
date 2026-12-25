@@ -1,6 +1,7 @@
 """Check the generated site offline with Python's standard library."""
 import json
 import pathlib
+import struct
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from urllib.parse import unquote, urljoin, urlsplit
@@ -62,6 +63,11 @@ def main():
     pages = {p.relative_to(ROOT).as_posix().removesuffix("index.html"): p for p in ROOT.rglob("index.html")}
     assert len(urls) == len(pages) and set(urls) == {root + path for path in pages}
     parsed = {path: Page(file, root + path) for path, file in pages.items()}
+    # The homepage decodes two grayscale byte planes for each elevation.
+    with (ROOT / "basel-2026.png").open("rb") as terrain:
+        header = terrain.read(26)
+    assert header.startswith(b"\x89PNG\r\n\x1a\n")
+    assert struct.unpack(">IIBB", header[16:]) == (2 * 1202, 1183, 8, 0)
     index = (ROOT / "llms.txt").read_text(encoding="utf-8")
     pubs = parsed["publications/"]
     citations = pubs.structured["mainEntity"]["itemListElement"]
