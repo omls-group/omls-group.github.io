@@ -24,7 +24,7 @@ def papers():
         if "t:" not in line:
             continue
         ax = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", line)
-        orv = re.search(r'OR\("([^"]+)"\)', line)
+        orv = re.search(r'OR\("([A-Za-z0-9_-]+)"\)', line)
         if ax:
             yield ax.group(1), f"https://arxiv.org/pdf/{ax.group(1)}"
         elif orv:
@@ -42,10 +42,15 @@ def main():
             pdf = pathlib.Path(tmp) / f"{key}.pdf"
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                    pdf.write_bytes(r.read())
+                    with pdf.open("wb") as output:
+                        while chunk := r.read(65536):
+                            if output.tell() + len(chunk) > 64 * 1024 * 1024:
+                                raise ValueError("PDF exceeds 64 MiB")
+                            output.write(chunk)
                 subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-singlefile", "-jpeg",
                                 "-jpegopt", "quality=82", "-scale-to-x", "320", "-scale-to-y", "-1",
-                                str(pdf), str(dest.with_suffix(""))], check=True)
+                                str(pdf), str(pdf.with_suffix(""))], check=True, timeout=60)
+                dest.write_bytes(pdf.with_suffix(".jpg").read_bytes())
                 print("made", dest.name)
                 made += 1
             except Exception as e:  # keep going; the page simply shows no preview
@@ -53,6 +58,8 @@ def main():
                 failed += 1
             time.sleep(1)  # be polite to arXiv
     print(f"{made} new thumbnail(s), {failed} failure(s)")
+    if failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
