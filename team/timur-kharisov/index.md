@@ -28,4 +28,4 @@ People
 
 ### Timur Kharisov joined as a new PhD student
 
-[Source](https://omls-group.github.io/team/timur-kharisov/)
+[Source](https://omls.unibas.ch/team/timur-kharisov/)

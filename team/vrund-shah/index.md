@@ -28,4 +28,4 @@ People
 
 ### Vrund and Nadezhda joined as new PhD students
 
-[Source](https://omls-group.github.io/team/vrund-shah/)
+[Source](https://omls.unibas.ch/team/vrund-shah/)

@@ -24,7 +24,7 @@ Foivos Alimisis is a postdoctoral researcher in the OMLS group. Foivos completed
 
 ICML 2026 · Training dynamics
 
-### [Why Do We Need Warm-up? A Theoretical Perspective](https://omls-group.github.io/publications/#paper-2510-03164)
+### [Why Do We Need Warm-up? A Theoretical Perspective](https://omls.unibas.ch/publications/#paper-2510-03164)
 
 Foivos Alimisis*, Rustem Islamov*, Aurelien Lucchi
 
@@ -48,4 +48,4 @@ People
 
 [Website](https://sites.google.com/view/foivos-alimisis)
 
-[Source](https://omls-group.github.io/team/foivos-alimisis/)
+[Source](https://omls.unibas.ch/team/foivos-alimisis/)

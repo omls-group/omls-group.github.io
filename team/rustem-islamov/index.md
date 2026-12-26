@@ -28,7 +28,7 @@ Rustem Islamov has been a PhD student in the OMLS group since 2023, advised by A
 
 NeurIPS 2026 · Distributed optimization
 
-### [What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity](https://omls-group.github.io/publications/#paper-2607-14731)
+### [What's in a Smoothness Constant? Tighter Rates for Local SGD with Bounded Second-order Heterogeneity](https://omls.unibas.ch/publications/#paper-2607-14731)
 
 Kumar Kshitij Patel*, Rustem Islamov*, Sebastian Stich, Aurelien Lucchi, Lingxiao Wang
 
@@ -36,7 +36,7 @@ Kumar Kshitij Patel*, Rustem Islamov*, Sebastian Stich, Aurelien Lucchi, Lingxia
 
 NeurIPS 2026 · Adaptive methods, Training dynamics
 
-### [Beyond a Single Explanation of the Adam-SGD Gap](https://omls-group.github.io/publications/#paper-2606-14259)
+### [Beyond a Single Explanation of the Adam-SGD Gap](https://omls.unibas.ch/publications/#paper-2606-14259)
 
 Chenxiang Zhang*, Rustem Islamov*, Enea Monzio Compagnoni, Jun Pang, Aurelien Lucchi, Antonio Orvieto
 
@@ -44,7 +44,7 @@ Chenxiang Zhang*, Rustem Islamov*, Enea Monzio Compagnoni, Jun Pang, Aurelien Lu
 
 ICML 2026 · SDEs, Adaptive methods, Compression
 
-### [On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach](https://omls-group.github.io/publications/#paper-2506-00181)
+### [On the Interaction of Batch Noise, Adaptivity, and Compression, under (L_0, L_1)-Smoothness: An SDE Approach](https://omls.unibas.ch/publications/#paper-2506-00181)
 
 Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Eduard Gorbunov, Aurelien Lucchi, Antonio Orvieto
 
@@ -52,7 +52,7 @@ Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Eduard Gorbunov, A
 
 UAI 2026 · Distributed optimization, Privacy
 
-### [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://omls-group.github.io/publications/#paper-2603-23472)
+### [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://omls.unibas.ch/publications/#paper-2603-23472)
 
 Rustem Islamov, Grigory Malinovsky, Alexander Gaponov, Aurelien Lucchi, Peter Richtárik, Eduard Gorbunov
 
@@ -60,7 +60,7 @@ Rustem Islamov, Grigory Malinovsky, Alexander Gaponov, Aurelien Lucchi, Peter Ri
 
 ICML 2026 · Training dynamics
 
-### [On the Role of Batch Size in Stochastic Conditional Gradient Methods](https://omls-group.github.io/publications/#paper-2603-21191)
+### [On the Role of Batch Size in Stochastic Conditional Gradient Methods](https://omls.unibas.ch/publications/#paper-2603-21191)
 
 Rustem Islamov, Roman Machacek, Aurelien Lucchi, Antony Silveti-Falls, Eduard Gorbunov, Volkan Cevher
 
@@ -68,7 +68,7 @@ Rustem Islamov, Roman Machacek, Aurelien Lucchi, Antony Silveti-Falls, Eduard Go
 
 ICML 2026 Oral · Training dynamics
 
-### [Non-Euclidean Gradient Descent Operates at the Edge of Stability](https://omls-group.github.io/publications/#paper-2603-05002)
+### [Non-Euclidean Gradient Descent Operates at the Edge of Stability](https://omls.unibas.ch/publications/#paper-2603-05002)
 
 Rustem Islamov, Michael Crawshaw, Jeremy Cohen, Robert Gower
 
@@ -76,7 +76,7 @@ Rustem Islamov, Michael Crawshaw, Jeremy Cohen, Robert Gower
 
 ICML 2026 · Training dynamics
 
-### [Why Do We Need Warm-up? A Theoretical Perspective](https://omls-group.github.io/publications/#paper-2510-03164)
+### [Why Do We Need Warm-up? A Theoretical Perspective](https://omls.unibas.ch/publications/#paper-2510-03164)
 
 Foivos Alimisis*, Rustem Islamov*, Aurelien Lucchi
 
@@ -84,7 +84,7 @@ Foivos Alimisis*, Rustem Islamov*, Aurelien Lucchi
 
 ICLR 2026 · SDEs, Adaptive methods, Privacy
 
-### [Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective](https://omls-group.github.io/publications/#paper-2603-03226)
+### [Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective](https://omls.unibas.ch/publications/#paper-2603-03226)
 
 Enea Monzio Compagnoni, Alessandro Stanghellini, Rustem Islamov, Aurelien Lucchi, Anastasia Koloskova
 
@@ -92,7 +92,7 @@ Enea Monzio Compagnoni, Alessandro Stanghellini, Rustem Islamov, Aurelien Lucchi
 
 NeurIPS 2025 · Adaptive methods
 
-### [Enhancing Optimizer Stability: Momentum Adaptation of the NGN Step-size](https://omls-group.github.io/publications/#paper-2508-15071)
+### [Enhancing Optimizer Stability: Momentum Adaptation of the NGN Step-size](https://omls.unibas.ch/publications/#paper-2508-15071)
 
 Rustem Islamov, Niccolò Ajroldi, Antonio Orvieto, Aurelien Lucchi
 
@@ -100,7 +100,7 @@ Rustem Islamov, Niccolò Ajroldi, Antonio Orvieto, Aurelien Lucchi
 
 Preprint · Distributed optimization, Compression, Privacy
 
-### [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy](https://omls-group.github.io/publications/#paper-2502-11682)
+### [Double Momentum and Error Feedback for Clipping with Fast Rates and Differential Privacy](https://omls.unibas.ch/publications/#paper-2502-11682)
 
 Rustem Islamov, Samuel Horvàth, Aurelien Lucchi, Peter Richtàrik, Eduard Gorbunov
 
@@ -108,7 +108,7 @@ Rustem Islamov, Samuel Horvàth, Aurelien Lucchi, Peter Richtàrik, Eduard Gorbu
 
 ICML 2025 · Compression, Distributed optimization
 
-### [Safe-EF: Error Feedback for Nonsmooth Constrained Optimization](https://omls-group.github.io/publications/#paper-2505-06053)
+### [Safe-EF: Error Feedback for Nonsmooth Constrained Optimization](https://omls.unibas.ch/publications/#paper-2505-06053)
 
 Rustem Islamov, Yarden As, Ilyas Fatkhullin
 
@@ -116,13 +116,13 @@ Rustem Islamov, Yarden As, Ilyas Fatkhullin
 
 ICML 2025 HiLD Workshop · SDEs, Adaptive methods, Compression
 
-### [On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach](https://omls-group.github.io/publications/#paper-on-the-interaction-of-noise-compression-role-and-adaptivity-under-l-l-smoothness-an-sde-based-approach)
+### [On the Interaction of Noise, Compression Role, and Adaptivity under (L₀, L₁)-Smoothness: An SDE-based Approach](https://omls.unibas.ch/publications/#paper-on-the-interaction-of-noise-compression-role-and-adaptivity-under-l-l-smoothness-an-sde-based-approach)
 
 Enea Monzio Compagnoni, Rustem Islamov, Antonio Orvieto, Eduard Gorbunov
 
 AISTATS 2025 Oral · SDEs, Compression, Distributed optimization
 
-### [Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs](https://omls-group.github.io/publications/#paper-2502-17009)
+### [Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs](https://omls.unibas.ch/publications/#paper-2502-17009)
 
 Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Aurelien Lucchi
 
@@ -130,7 +130,7 @@ Enea Monzio Compagnoni, Rustem Islamov, Frank Norbert Proske, Aurelien Lucchi
 
 ICLR 2025 · SDEs, Adaptive methods
 
-### [Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise](https://omls-group.github.io/publications/#paper-2411-15958)
+### [Adaptive Methods through the Lens of SDEs: Theoretical Insights on the Role of Noise](https://omls.unibas.ch/publications/#paper-2411-15958)
 
 Enea Monzio Compagnoni, Tianlin Liu, Rustem Islamov, Frank Norbert Proske, Antonio Orvieto, Aurelien Lucchi
 
@@ -138,7 +138,7 @@ Enea Monzio Compagnoni, Tianlin Liu, Rustem Islamov, Frank Norbert Proske, Anton
 
 NeurIPS 2024 · Loss landscapes
 
-### [Loss Landscape Characterization of Neural Networks without Over-Parametrization](https://omls-group.github.io/publications/#paper-2410-12455)
+### [Loss Landscape Characterization of Neural Networks without Over-Parametrization](https://omls.unibas.ch/publications/#paper-2410-12455)
 
 Rustem Islamov, Niccolò Ajroldi, Antonio Orvieto, Aurelien Lucchi
 
@@ -146,7 +146,7 @@ Rustem Islamov, Niccolò Ajroldi, Antonio Orvieto, Aurelien Lucchi
 
 ICLR 2025 · Distributed optimization, Compression
 
-### [Towards Faster Decentralized Stochastic Optimization with Communication Compression](https://omls-group.github.io/publications/#paper-2405-20114)
+### [Towards Faster Decentralized Stochastic Optimization with Communication Compression](https://omls.unibas.ch/publications/#paper-2405-20114)
 
 Rustem Islamov*, Yuan Gao*, Sebastian U Stich
 
@@ -154,7 +154,7 @@ Rustem Islamov*, Yuan Gao*, Sebastian U Stich
 
 ICLR 2024 · Distributed optimization, Compression
 
-### [EControl: Fast Distributed Optimization with Compression and Error Control](https://omls-group.github.io/publications/#paper-2311-05645)
+### [EControl: Fast Distributed Optimization with Compression and Error Control](https://omls.unibas.ch/publications/#paper-2311-05645)
 
 Yuan Gao*, Rustem Islamov*, Sebastian Stich
 
@@ -162,7 +162,7 @@ Yuan Gao*, Rustem Islamov*, Sebastian Stich
 
 AISTATS 2024 · Distributed optimization
 
-### [AsGrad: A Sharp Unified Analysis of Asynchronous-SGD Algorithms](https://omls-group.github.io/publications/#paper-2310-20452)
+### [AsGrad: A Sharp Unified Analysis of Asynchronous-SGD Algorithms](https://omls.unibas.ch/publications/#paper-2310-20452)
 
 Rustem Islamov, Mher Safaryan, Dan Alistarh
 
@@ -198,4 +198,4 @@ Events
 
 [Symposium](https://cemse.kaust.edu.sa/ai/aii-symp-2024)
 
-[Source](https://omls-group.github.io/team/rustem-islamov/)
+[Source](https://omls.unibas.ch/team/rustem-islamov/)

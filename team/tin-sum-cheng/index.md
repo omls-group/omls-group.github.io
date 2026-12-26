@@ -24,7 +24,7 @@ Tin Sum Cheng was the group's first PhD graduate, completing a PhD in machine le
 
 ICLR 2026 · Training dynamics, Adaptive methods
 
-### [Optimizer choice matters for the emergence of Neural Collapse](https://omls-group.github.io/publications/#paper-2602-16642)
+### [Optimizer choice matters for the emergence of Neural Collapse](https://omls.unibas.ch/publications/#paper-2602-16642)
 
 Jim Zhao, Tin Sum Cheng, Wojciech Masarczyk, Aurelien Lucchi
 
@@ -32,7 +32,7 @@ Jim Zhao, Tin Sum Cheng, Wojciech Masarczyk, Aurelien Lucchi
 
 Preprint · Generalization, LLMs
 
-### [Sharp Generalization Bounds for Foundation Models with Asymmetric Randomized Low-Rank Adapters](https://omls-group.github.io/publications/#paper-2506-14530)
+### [Sharp Generalization Bounds for Foundation Models with Asymmetric Randomized Low-Rank Adapters](https://omls.unibas.ch/publications/#paper-2506-14530)
 
 Anastasis Kratsios, Tin Sum Cheng, Aurelien Lucchi, Haitz Sáez de Ocáriz Borde
 
@@ -40,7 +40,7 @@ Anastasis Kratsios, Tin Sum Cheng, Aurelien Lucchi, Haitz Sáez de Ocáriz Borde
 
 Preprint · Generalization
 
-### [Beyond Universal Approximation Theorems: Algorithmic Uniform Approximation by Neural Networks Trained with Noisy Data](https://omls-group.github.io/publications/#paper-2509-00924)
+### [Beyond Universal Approximation Theorems: Algorithmic Uniform Approximation by Neural Networks Trained with Noisy Data](https://omls.unibas.ch/publications/#paper-2509-00924)
 
 Anastasis Kratsios, Tin Sum Cheng, Daniel Roy
 
@@ -48,7 +48,7 @@ Anastasis Kratsios, Tin Sum Cheng, Daniel Roy
 
 NeurIPS 2024 · Kernel methods, Generalization
 
-### [A Comprehensive Analysis on the Learning Curve in Kernel Ridge Regression](https://omls-group.github.io/publications/#paper-2410-17796)
+### [A Comprehensive Analysis on the Learning Curve in Kernel Ridge Regression](https://omls.unibas.ch/publications/#paper-2410-17796)
 
 Tin Sum Cheng, Aurelien Lucchi, Anastasis Kratsios, David Belius
 
@@ -56,7 +56,7 @@ Tin Sum Cheng, Aurelien Lucchi, Anastasis Kratsios, David Belius
 
 ICML 2024 · Kernel methods, Generalization
 
-### [Characterizing overfitting in kernel ridgeless regression through the eigenspectrum](https://omls-group.github.io/publications/#paper-2402-01297)
+### [Characterizing overfitting in kernel ridgeless regression through the eigenspectrum](https://omls.unibas.ch/publications/#paper-2402-01297)
 
 Tin Sum Cheng, Aurelien Lucchi, Anastasis Kratsios, David Belius
 
@@ -64,7 +64,7 @@ Tin Sum Cheng, Aurelien Lucchi, Anastasis Kratsios, David Belius
 
 NeurIPS 2023 · Kernel methods, Generalization
 
-### [A theoretical analysis of the test error of finite-rank kernel ridge regression](https://omls-group.github.io/publications/#paper-2310-00987)
+### [A theoretical analysis of the test error of finite-rank kernel ridge regression](https://omls.unibas.ch/publications/#paper-2310-00987)
 
 Tin Sum Cheng, Aurelien Lucchi, Anastasis Kratsios, Ivan Dokmanić, David Belius
 
@@ -96,4 +96,4 @@ Events
 
 [DeepK 2024](https://www.esat.kuleuven.be/stadius/E/DEEPK2024/index.php)
 
-[Source](https://omls-group.github.io/team/tin-sum-cheng/)
+[Source](https://omls.unibas.ch/team/tin-sum-cheng/)

@@ -26,7 +26,7 @@ Jim Zhao has been a PhD student in the OMLS group since 2022, advised by Aurelie
 
 ICLR 2026 · Training dynamics, Adaptive methods
 
-### [Optimizer choice matters for the emergence of Neural Collapse](https://omls-group.github.io/publications/#paper-2602-16642)
+### [Optimizer choice matters for the emergence of Neural Collapse](https://omls.unibas.ch/publications/#paper-2602-16642)
 
 Jim Zhao, Tin Sum Cheng, Wojciech Masarczyk, Aurelien Lucchi
 
@@ -34,7 +34,7 @@ Jim Zhao, Tin Sum Cheng, Wojciech Masarczyk, Aurelien Lucchi
 
 NeurIPS 2024 · Second-order methods, Loss landscapes
 
-### [Theoretical characterisation of the Gauss-Newton conditioning in Neural Networks](https://omls-group.github.io/publications/#paper-2411-02139)
+### [Theoretical characterisation of the Gauss-Newton conditioning in Neural Networks](https://omls.unibas.ch/publications/#paper-2411-02139)
 
 Jim Zhao, Sidak Pal Singh, Aurelien Lucchi
 
@@ -42,7 +42,7 @@ Jim Zhao, Sidak Pal Singh, Aurelien Lucchi
 
 AISTATS 2025 Oral · Second-order methods
 
-### [Cubic regularized subspace Newton for non-convex optimization](https://omls-group.github.io/publications/#paper-2406-16666)
+### [Cubic regularized subspace Newton for non-convex optimization](https://omls.unibas.ch/publications/#paper-2406-16666)
 
 Jim Zhao, Aurelien Lucchi, Nikita Doikov
 
@@ -56,4 +56,4 @@ Events
 
 [NeurIPS](https://neurips.cc/)
 
-[Source](https://omls-group.github.io/team/jim-zhao/)
+[Source](https://omls.unibas.ch/team/jim-zhao/)

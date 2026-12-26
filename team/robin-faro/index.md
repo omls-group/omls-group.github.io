@@ -24,7 +24,7 @@ Robin Faro is a PhD student at the University of Basel, jointly supervised by Il
 
 Model release · Diffusion models, LLMs
 
-### [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](https://omls-group.github.io/publications/#paper-basil)
+### [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](https://omls.unibas.ch/publications/#paper-basil)
 
 Andrea Miele, Robin Faro, Riccardo Tripodi, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic
 
@@ -32,7 +32,7 @@ Andrea Miele, Robin Faro, Riccardo Tripodi, Kimon Protopapas, Aurelien Lucchi, I
 
 Technical report · LLMs
 
-### [Bench the Weights: Can AI Agents Debug Neural Networks?](https://omls-group.github.io/publications/#paper-2611-37936)
+### [Bench the Weights: Can AI Agents Debug Neural Networks?](https://omls.unibas.ch/publications/#paper-2611-37936)
 
 Robin Faro*, Antonio Lopardo*, Andrea Miele*, Aurelien Lucchi, Ilija Bogunovic
 
@@ -40,10 +40,10 @@ Robin Faro*, Antonio Lopardo*, Andrea Miele*, Aurelien Lucchi, Ilija Bogunovic
 
 Preprint · Reinforcement learning, LLMs
 
-### [Frontier Learning: Training LLM Reasoners at the Edge of Capability](https://omls-group.github.io/publications/#paper-2609-35426)
+### [Frontier Learning: Training LLM Reasoners at the Edge of Capability](https://omls.unibas.ch/publications/#paper-2609-35426)
 
 Robin Faro, Shyam Sundhar Ramesh, Ilija Bogunovic, Aurelien Lucchi
 
 [arXiv](https://arxiv.org/abs/2609.35426)
 
-[Source](https://omls-group.github.io/team/robin-faro/)
+[Source](https://omls.unibas.ch/team/robin-faro/)

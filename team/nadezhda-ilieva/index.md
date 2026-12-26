@@ -24,7 +24,7 @@ Nadezhda Ilieva has been a PhD student in the OMLS group and the ELLIS PhD Progr
 
 NeurIPS 2026 BeNTo Workshop Oral · Diffusion models, LLMs
 
-### [Loopholing All the Way: Language Modeling with pure Self-Conditioning](https://omls-group.github.io/publications/#paper-2610-30068)
+### [Loopholing All the Way: Language Modeling with pure Self-Conditioning](https://omls.unibas.ch/publications/#paper-2610-30068)
 
 Adrien Deschenaux*, Nadezhda Ilieva*, Justin Deschenaux*, Manuel Madeira, Dorina Thanou, Aurelien Lucchi, Antonio Orvieto, Caglar Gulcehre, Pascal Frossard
 
@@ -36,4 +36,4 @@ People
 
 ### Vrund and Nadezhda joined as new PhD students
 
-[Source](https://omls-group.github.io/team/nadezhda-ilieva/)
+[Source](https://omls.unibas.ch/team/nadezhda-ilieva/)

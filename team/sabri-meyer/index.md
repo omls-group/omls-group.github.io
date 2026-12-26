@@ -26,7 +26,7 @@ Sabri Meyer has been a PhD candidate in quantum machine learning in the OMLS gro
 
 Preprint · Quantum ML, Generalization
 
-### [Shaping double descent in quantum extreme learning through model design](https://omls-group.github.io/publications/#paper-2610-06581)
+### [Shaping double descent in quantum extreme learning through model design](https://omls.unibas.ch/publications/#paper-2610-06581)
 
 Sabri Meyer, Ege Yilmaz, Aurelien Lucchi, Francesco Tacchino, Francesco Scala
 
@@ -34,10 +34,10 @@ Sabri Meyer, Ege Yilmaz, Aurelien Lucchi, Francesco Tacchino, Francesco Scala
 
 Physical Review Research · Quantum ML, Training dynamics
 
-### [Gradient scalability and Taylor surrogation of quantum cost landscapes](https://omls-group.github.io/publications/#paper-2507-06344)
+### [Gradient scalability and Taylor surrogation of quantum cost landscapes](https://omls.unibas.ch/publications/#paper-2507-06344)
 
 Sabri Meyer, Francesco Scala, Francesco Tacchino, Aurelien Lucchi
 
 [arXiv](https://arxiv.org/abs/2507.06344) [Journal](https://doi.org/10.1103/l9bp-dccf)
 
-[Source](https://omls-group.github.io/team/sabri-meyer/)
+[Source](https://omls.unibas.ch/team/sabri-meyer/)

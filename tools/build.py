@@ -11,10 +11,11 @@ import shutil
 import subprocess
 import tempfile
 
-# The public address of the site. Change this if the site moves (e.g. to https://omls.dmi.unibas.ch/).
-SITE = "https://omls-group.github.io/"
+GOOGLE_SITE_VERIFICATION = ()  # Public Search Console meta tag values for the old and new sites.
+PLAUSIBLE_ENDPOINT = ""  # Leave empty until the collector and privacy notice are approved.
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = f"https://{(ROOT / 'CNAME').read_text(encoding='ascii').strip()}/"
 TEMPLATE = ROOT / "tools" / "template.html"
 NAME = "OMLS Group"
 FULL = "Optimization for Machine Learning Systems group"
@@ -138,6 +139,14 @@ def asset(filename):
 
 
 def main():
+    host = r"https://(?:[a-z0-9-]+\.)+[a-z]{2,63}/"
+    if not re.fullmatch(host, SITE):
+        raise SystemExit("CNAME must contain a single hostname.")
+    if PLAUSIBLE_ENDPOINT and not re.fullmatch(host + "api/event", PLAUSIBLE_ENDPOINT):
+        raise SystemExit("Expected an HTTPS Plausible /api/event endpoint without credentials or parameters.")
+    if isinstance(GOOGLE_SITE_VERIFICATION, str) or any(
+            not re.fullmatch(r"[A-Za-z0-9_-]+", token) for token in GOOGLE_SITE_VERIFICATION):
+        raise SystemExit("Use a tuple of Search Console HTML tag content values.")
     payload = render()
     data = payload["data"]
     source = TEMPLATE.read_text(encoding="utf-8")
@@ -148,6 +157,10 @@ def main():
     digest = base64.b64encode(hashlib.sha256(theme.encode()).digest()).decode()
     csp = (f"default-src 'none'; script-src 'self' 'sha256-{digest}'; style-src 'self' 'unsafe-inline'; "
            "img-src 'self'; frame-src https://www.google.com; base-uri 'self'; form-action 'none'")
+    analytics = ""
+    if PLAUSIBLE_ENDPOINT:
+        csp += f"; connect-src {PLAUSIBLE_ENDPOINT}"
+        analytics = f' data-plausible="{PLAUSIBLE_ENDPOINT}"'
     header = header.replace('href="styles.css"', f'href="{asset("styles.css")}"')
     pages = [(key, *values, None) for key, values in PAGES.items()]
     for m in data["TEAM"]:
@@ -187,7 +200,10 @@ def main():
 <meta name="twitter:card" content="{'summary' if image else 'summary_large_image'}">
 <script type="application/ld+json">{structured(page, url, title, data, member)}</script>'''
         nav = "team" if member else page
-        top = header.replace("<body>", f'<body data-page="{page}">').replace('href="#main"', f'href="{path or "./"}#main"')
+        if page == "home":
+            for token in GOOGLE_SITE_VERIFICATION:
+                meta += f'\n<meta name="google-site-verification" content="{token}">'
+        top = header.replace("<body>", f'<body data-page="{page}"{analytics}>').replace('href="#main"', f'href="{path or "./"}#main"')
         top = top.replace(f'data-p="{nav}"', f'data-p="{nav}" aria-current="page"')
         scripts = ["site.js"] + {"home": ["landscape.js"], "contact": ["contact.js"]}.get(page, [])
         js = "".join(f'<script src="{asset(file)}"></script>\n' for file in scripts)

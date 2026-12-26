@@ -30,4 +30,4 @@ Francesco works on the quantum ML project with IBM.
 
 [Website](https://fran-scala.github.io/)
 
-[Source](https://omls-group.github.io/team/jan-schmelzer/)
+[Source](https://omls.unibas.ch/team/jan-schmelzer/)
