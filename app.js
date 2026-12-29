@@ -166,9 +166,10 @@
   ];
 
   const D = "https://docs.google.com/document/d/";
-  // Master's thesis projects: [title, link to the proposal, proposers (names from TEAM, or plain text for external people)]
+  // Master's thesis projects: [title, proposal URL or mailto: link, proposers (names from TEAM, or plain text for external people), optional { label, note }]
   const PROJECTS = [
     { area: "Deep Learning", c: ["#2563c9", "#19a7c4"], list: [
+      ["Topics in Diffusion Language Models", "mailto:nadezhda.ilieva@unibas.ch?subject=Master%27s%20Thesis%3A%20Topics%20in%20Diffusion%20Language%20Models", ["Nadezhda Ilieva", "Aurelien Lucchi"], { note: "We will define the exact direction together once we meet, based on current research and your interests." }],
       ["Sharpness Dynamics in State Space Models", "https://drive.google.com/file/d/1Ex93QdIOhLNPYksYgPFgiXftn5aNg1nr/view?usp=drive_link", ["Foivos Alimisis", "Aurelien Lucchi"]]] },
     { area: "Optimization", c: ["#19a7c4", "#0e9a7f"], list: [
       ["Benchmarking Muon-type Algorithms for LLM Training", D + "10n9tS1Sttk58CMrpsAJxIN1ksRxTrdUwq9CDRSIPMVw/edit?usp=sharing", ["Rustem Islamov", "Aurelien Lucchi"]],
@@ -320,11 +321,13 @@
     }).join("");
     // Master's thesis projects: one card each, with the people proposing it
     const joinNames = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " & " + a[a.length - 1];
-    $("#project-grid").innerHTML = PROJECTS.flatMap(p => p.list.map(([t, u, by = []]) => {
+    $("#project-grid").innerHTML = PROJECTS.flatMap(p => p.list.map(([t, u, by = [], opt = {}]) => {
       const industry = /\(industry-partnered\)/i.test(t), title = t.replace(/\s*\(industry-partnered\)/i, "");
       const members = by.map(n => TEAM.find(x => x.n === n)).filter(Boolean);
       const names = by.map(n => { const x = TEAM.find(y => y.n === n); return x ? `<a href="${memberURL(x)}">${x.n}</a>` : n; });
-      return `<li class="card"><span class="mono">${p.area}${industry ? '<span class="tag">Industry partner</span>' : ""}</span><h3><a href="${u}" target="_blank" rel="noopener">${title}</a></h3>${by.length ? `<div class="pby"><div class="rpeople">${members.map(x => `<a href="${memberURL(x)}" title="${x.n}">${avatarHTML(x, "xs")}</a>`).join("")}</div><p>${joinNames(names)}</p></div>` : ""}<a class="more" href="${u}" target="_blank" rel="noopener">Read the proposal ↗</a></li>`;
+      const isMail = /^mailto:/i.test(u), ext = isMail ? "" : ' target="_blank" rel="noopener"';
+      const cta = opt.label || (isMail ? "Reach out →" : "Read the proposal ↗");
+      return `<li class="card"><span class="mono">${p.area}${industry ? '<span class="tag">Industry partner</span>' : ""}</span><h3><a href="${u}"${ext}>${title}</a></h3>${opt.note ? `<p class="pnote">${opt.note}</p>` : ""}${by.length ? `<div class="pby"><div class="rpeople">${members.map(x => `<a href="${memberURL(x)}" title="${x.n}">${avatarHTML(x, "xs")}</a>`).join("")}</div><p>${joinNames(names)}</p></div>` : ""}<a class="more" href="${u}"${ext}>${cta}</a></li>`;
     })).join("");
   }
 

@@ -292,6 +292,7 @@ a.me:hover{color:var(--link);text-decoration-color:currentColor}
 .card h3{font-size:1.15rem;line-height:1.3}
 .card h3 a{color:var(--ink);text-decoration:none}
 .card h3 a:hover{color:var(--link);text-decoration:underline}
+.card .pnote{font-size:.92rem;line-height:1.5}
 .card .years{margin-top:6px}
 .pby{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px}
 .pby .rpeople{margin:0;padding:0 0 0 6px;flex:none}
@@ -299,8 +300,8 @@ a.me:hover{color:var(--link);text-decoration-color:currentColor}
 .pby p a{color:inherit}
 .card .more{font-size:.88rem;font-weight:600;text-decoration:none;padding-top:6px}
 .card .more:hover{text-decoration:underline}
-.card .pby + .more{padding-top:4px}
 .card > .more:only-of-type{margin-top:auto}
+.card > .pby + .more{margin-top:0;padding-top:4px}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}}
 
